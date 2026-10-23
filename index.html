@@ -1,0 +1,3449 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Từ vựng Reading- Lớp Anh thầy Kết</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+ header {
+  background-color: #ffd6ba;
+  padding: 15px 20px;
+  font-weight: bold;
+  color: #7a4e3e;
+  display: flex;
+  flex-wrap: wrap;       
+  align-items: center;
+  justify-content: space-between;  /* Left luôn bên trái, center căn giữa */
+  gap: 15px;
+}
+
+/* Left: icon + home text */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;          /* không bị co lại */
+}
+
+.header-left a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 24px;
+  color: #7a4e3e;
+  text-decoration: none;
+}
+
+.header-left a i {
+  font-size: 28px;
+}
+
+/* Center title */
+header {
+  position: relative;
+}
+
+.header-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  font-size: 32px;
+  margin: 0;
+  white-space: nowrap;
+}
+/* ===== TOP SELECT ===== */
+.top-bar{
+  width:85%;
+  margin:20px auto;
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.top-bar select{
+  min-width:240px;
+  flex-shrink:0;
+}
+
+.top-bar audio{
+  flex:1;
+  height:42px;
+}
+
+select {
+  padding: 8px 14px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: 2px solid #a0e7e5;
+  background-color: #e3fdfd;
+}
+
+
+
+/* MEDIA QUERY cho điện thoại */
+@media (max-width: 480px) {
+
+  .header-center {
+    flex-basis: 100%;
+    order: 2;
+    text-align: center;
+    position: static;
+    transform: none;
+    margin-top: 8px;
+  }
+
+  .header-left {
+    order: 1;
+  }
+
+  /* Lesson + Audio xuống hàng trên điện thoại */
+  .top-bar{
+    flex-direction: column;
+    align-items: stretch;
+    width: 90%;
+  }
+
+  .top-bar select{
+    width: 100%;
+  }
+
+  .top-bar audio{
+    width: 100%;
+  }
+}
+
+  header {
+    padding: 10px 15px;
+  }
+  .header-left a {
+    font-size: 18px;
+  }
+  .header-left a i {
+    font-size: 20px;
+  }
+  .header-center {
+    font-size: 22px;
+  }
+}
+
+
+
+
+  .top-select {
+    display: flex;
+    justify-content: flex-start;
+    margin: 20px 40px;
+  }
+
+  select {
+    padding: 8px 14px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: 2px solid #a0e7e5;
+    background-color: #e3fdfd;
+  }
+
+  /* Word list */
+  .word-list {
+    width: 85%;
+    margin: 20px auto;
+    background-color: #E0FBE2;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: left;
+    font-size: 22px;
+  }
+
+.word-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 10px;
+  border-bottom: 1px dashed #ffb3ba;
+  transition: background-color .15s ease-in-out;
+}
+.word-row:last-child { border-bottom: none; }
+
+/* Hover đổi màu */
+.word-row:hover {
+  background-color: #fffacd; /* xanh nhạt dễ thấy */
+  cursor: pointer;
+}
+
+  /* Ôn tập */
+  .review-box {
+    margin: 40px auto;
+    width: 70%;
+    background-color: #ffe5ec;
+    padding: 25px;
+    font-weight: bold;
+    color: #607274;
+    font-size: 26px;
+    border-radius: 12px;
+    position: relative;
+  }
+  .review-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 15px;
+}
+.review-buttons button {
+  background-color: #a0e7e5;
+  border: none;
+  padding: 12px 20px;
+  font-size: 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.review-buttons button:hover {
+  background-color: #ffb3ba;
+}
+
+
+  /* Bài tập */
+  .exercise {
+    width: 80%;
+    margin: 0 auto 30px auto;
+    font-size: 22px;
+    text-align: left;
+  }
+
+  .exercise input {
+    width: 220px;
+    font-size: 20px;
+    padding: 5px;
+    margin-left: 10px;
+    border-radius: 6px;
+  }
+
+  .exercise button {
+    margin-left: 10px;
+    padding: 6px 12px;
+    font-size: 18px;
+    background-color: #a0e7e5;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+  }
+
+  .exercise button:hover {
+    background-color: #ffb3ba;
+  }
+
+  .result {
+    font-weight: bold;
+    color: #C5705D;
+    font-size: 20px;
+    margin-left: 10px;
+  }
+
+
+.audio-box{
+  width:80%;
+  margin:40px auto;
+  padding:25px;
+  background:#e3fdfd;
+  border-radius:12px;
+  text-align:center;
+}
+
+.audio-box h2{
+  color:#7a4e3e;
+  margin-bottom:15px;
+}
+
+.audio-box audio{
+  width:100%;
+  max-width:700px;
+}
+
+.audio-note{
+  margin-top:10px;
+  color:#666;
+  font-size:18px;
+}
+
+
+  footer {
+    font-size: 22px;
+    margin-top: 40px;
+    padding: 20px;
+    color: #7a4e3e;
+    background-color: #fff0e1;
+  }
+
+.speaker-icon{
+  margin-left:10px;
+  color:#4a7c59;
+  cursor:pointer;
+  font-size:18px;
+}
+
+.speaker-icon:hover{
+  color:#ff6b6b;
+}
+
+.word-text{
+    display:flex;
+    align-items:flex-start;
+    width:100%;
+}
+
+.en-word{
+    width:420px;      /* chỉnh tăng giảm */
+    flex-shrink:0;
+    font-weight:600;
+}
+
+.vn-word{
+    flex:1;
+}
+
+/* ===== ẨN / HIỆN NGHĨA TỪ VỰNG ===== */
+
+
+.word-list.hide-all-meanings .vn-word {
+    visibility: hidden !important;
+}
+
+/* Từ nào được click để hiện riêng thì hiện lên */
+.word-list.hide-all-meanings .vn-word.show-individual {
+    visibility: visible !important;
+}
+
+.en-word {
+    cursor: pointer;
+}
+
+.en-word:hover {
+    color: #d66b5d;
+}
+
+.en-word {
+    cursor: pointer;
+}
+
+.en-word:hover {
+    color: #d66b5d;
+}
+
+.toggle-meaning-box {
+    width: 85%;
+    margin: 20px auto -5px auto;
+    text-align: left;
+}
+
+#toggleMeaningBtn {
+    background: #ffd6ba;
+    color: #7a4e3e;
+    border: 2px solid #f3b28f;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+#toggleMeaningBtn:hover {
+    background: #ffb3ba;
+    transform: translateY(-1px);
+}
+
+
+@media (max-width:768px){
+
+  .word-text{
+      display:inline;
+  }
+
+  .en-word{
+      width:auto;
+      min-width:auto;
+      display:inline;
+      font-weight:600;
+  }
+
+  .vn-word{
+      display:inline;
+  }
+
+}
+
+  .confetti {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    background: red;
+    opacity: .9;
+    animation: pop .9s ease-out forwards;
+  }
+  @keyframes pop {
+    0% { transform: translate(0,0) scale(1); opacity:1;}
+    50% {transform: translate(calc(var(--x)*.5),calc(var(--y)*.4)) scale(1.1);opacity:1;}
+    100% {transform: translate(var(--x),var(--y)) scale(.5);opacity:0;}
+  }
+
+
+css
+/* =========================================================
+   🐸 FROG VOCABULARY GAME
+   ========================================================= */
+
+.frog-game-section {
+  width: 100%;
+  max-width: 1100px;
+  margin: 50px auto 60px;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
+.frog-game-title {
+  font-size: 28px;
+  color: #47785c;
+  margin-bottom: 8px;
+}
+
+.frog-game-subtitle {
+  color: #718078;
+  font-size: 17px;
+  margin-bottom: 18px;
+}
+
+/* GAME BOX */
+.frog-game {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+  max-width: 1050px;
+  height: 560px;
+  box-sizing: border-box;
+  overflow: hidden;
+  border-radius: 28px;
+  border: 4px solid #a8d8b5;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.55) 0 5px, transparent 6px),
+    linear-gradient(
+      to bottom,
+      #c9f2e3 0%,
+      #b6e7d7 45%,
+      #8ed0bd 75%,
+      #71b69f 100%
+    );
+  box-shadow: 0 12px 35px rgba(69,120,91,.18);
+}
+
+/* ánh sáng mặt nước */
+.frog-game::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 70% 30%, rgba(255,255,255,.28), transparent 30%),
+    radial-gradient(ellipse at 25% 75%, rgba(255,255,255,.18), transparent 25%);
+  pointer-events: none;
+}
+
+/* Bọt nước */
+.water-bubble {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border: 2px solid rgba(255,255,255,.55);
+  border-radius: 50%;
+  animation: bubbleUp 5s infinite ease-in;
+  opacity: .7;
+}
+
+.water-bubble.b1 {
+  left: 12%;
+  bottom: 30px;
+  animation-delay: .5s;
+}
+
+.water-bubble.b2 {
+  left: 75%;
+  bottom: 50px;
+  animation-delay: 2s;
+}
+
+.water-bubble.b3 {
+  left: 48%;
+  bottom: 20px;
+  animation-delay: 3.2s;
+}
+
+@keyframes bubbleUp {
+  0% {
+    transform: translateY(0) scale(.7);
+    opacity: 0;
+  }
+  30% { opacity: .8; }
+  100% {
+    transform: translateY(-260px) scale(1.3);
+    opacity: 0;
+  }
+}
+
+/* SCORE */
+.frog-score {
+  position: absolute;
+  top: 15px;
+  left: 18px;
+  z-index: 20;
+  background: rgba(255,255,255,.82);
+  padding: 9px 15px;
+  border-radius: 14px;
+  color: #47785c;
+  font-weight: bold;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+/* nghĩa tiếng Việt */
+.frog-question {
+  position: absolute;
+  z-index: 15;
+  top: 58px;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 280px;
+  max-width: 75%;
+  padding: 15px 25px;
+  background: rgba(255,255,255,.91);
+  border: 3px solid #91c9a4;
+  border-radius: 18px;
+  color: #47785c;
+  font-size: 27px;
+  font-weight: bold;
+  box-shadow: 0 7px 20px rgba(58,107,78,.15);
+}
+
+/* Khu vực ruồi */
+.fly-zone {
+  position: absolute;
+  inset: 125px 20px 150px;
+}
+
+/* RUỒI */
+.vocab-fly {
+  position: absolute;
+  z-index: 10;
+
+  /* Toàn bộ bảng là vùng click */
+  cursor: pointer;
+  user-select: none;
+
+  /* Không cho double tap trên điện thoại */
+  touch-action: manipulation;
+
+  transition:
+    transform .18s ease,
+    filter .18s ease;
+
+  animation: flyMove 4s ease-in-out infinite alternate;
+}
+
+/* Rê chuột vào → nổi lên */
+.vocab-fly:hover {
+  transform: scale(1.12);
+  filter: brightness(1.06);
+  z-index: 30;
+}
+
+/* Làm rõ đây là một nút */
+.vocab-fly:active {
+  transform: scale(.96);
+}
+
+.vocab-fly:hover {
+  transform: scale(1.12);
+}
+
+.fly-body {
+  position: relative;
+
+  /* Kích thước bảng vừa phải */
+  min-width: 120px;
+  max-width: 180px;
+
+  /* Toàn bộ bảng là nút */
+  padding: 11px 15px;
+
+  background: rgba(255,255,255,.95);
+
+  border: 3px solid #668a77;
+  border-radius: 16px;
+
+  color: #3e5d4b;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  text-align: center;
+
+  box-shadow:
+    0 5px 13px rgba(0,0,0,.14);
+
+  /* Rất quan trọng:
+     vùng click bao phủ toàn bảng */
+  box-sizing: border-box;
+}
+
+
+.fly-body::before,
+.fly-body::after {
+  content: "";
+  position: absolute;
+  width: 17px;
+  height: 12px;
+  background: rgba(255,255,255,.8);
+  border: 2px solid #7b9c8a;
+  border-radius: 50%;
+  top: -9px;
+}
+
+.fly-body::before {
+  left: 12px;
+  transform: rotate(-25deg);
+}
+
+.fly-body::after {
+  right: 12px;
+  transform: rotate(25deg);
+}
+
+/* icon ruồi */
+.fly-face {
+  font-size: 25px;
+  display: block;
+  margin-bottom: 4px;
+  pointer-events: none;
+}
+
+/* Các vị trí ban đầu */
+.fly-0 {
+  left: 5%;
+  top: 8%;
+  animation-duration: 3.7s;
+}
+
+.fly-1 {
+  right: 5%;
+  top: 10%;
+  animation-duration: 4.3s;
+  animation-delay: -.8s;
+}
+
+.fly-2 {
+  left: 35%;
+  top: 42%;
+  animation-duration: 3.3s;
+  animation-delay: -1.5s;
+}
+
+.fly-3 {
+  right: 12%;
+  bottom: 5%;
+  animation-duration: 4.8s;
+  animation-delay: -.4s;
+}
+
+@keyframes flyMove {
+  0% {
+    transform: translate(0,0) rotate(-3deg);
+  }
+  25% {
+    transform: translate(25px,-18px) rotate(4deg);
+  }
+  50% {
+    transform: translate(-20px,25px) rotate(-4deg);
+  }
+  75% {
+    transform: translate(30px,15px) rotate(3deg);
+  }
+  100% {
+    transform: translate(-15px,-20px) rotate(-2deg);
+  }
+}
+
+/* ẾCH */
+.frog-character {
+  position: absolute;
+  z-index: 25;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 150px;
+  height: 125px;
+  transition: transform .3s ease;
+}
+
+/* lá sen */
+.lily-pad {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 245px;
+  height: 80px;
+  background: #70ad78;
+  border-radius: 50%;
+  box-shadow:
+    inset -8px -8px 0 rgba(45,110,66,.18),
+    0 8px 15px rgba(0,0,0,.12);
+}
+
+.lily-pad::after {
+  content: "";
+  position: absolute;
+  right: 40px;
+  top: -5px;
+  width: 80px;
+  height: 65px;
+  background: #8bc38c;
+  clip-path: polygon(0 50%,100% 0,100% 100%);
+}
+
+/* thân ếch */
+.frog-body {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 105px;
+  height: 78px;
+  background: #65a968;
+  border-radius: 50% 50% 42% 42%;
+  border: 4px solid #477e50;
+  box-shadow: inset -8px -8px rgba(48,107,57,.15);
+}
+
+/* mắt */
+.frog-eye {
+  position: absolute;
+  top: -25px;
+  width: 38px;
+  height: 38px;
+  background: #75b875;
+  border: 4px solid #477e50;
+  border-radius: 50%;
+}
+
+.frog-eye.left {
+  left: 8px;
+}
+
+.frog-eye.right {
+  right: 8px;
+}
+
+.frog-eye::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 14px;
+  background: #17241a;
+  border-radius: 50%;
+  left: 11px;
+  top: 9px;
+}
+
+/* miệng */
+.frog-mouth {
+  position: absolute;
+  z-index: 10;
+  width: 55px;
+  height: 22px;
+  border-bottom: 4px solid #305f38;
+  border-radius: 50%;
+  left: 25px;
+  top: 38px;
+}
+
+/* lưỡi */
+.frog-tongue {
+  position: absolute;
+  z-index: 50;
+
+  left: 0;
+  top: 0;
+
+  width: 0;
+
+  background: #ef7991;
+  border-radius: 999px;
+
+  pointer-events: none;
+
+  opacity: 0;
+  transition:
+    width 0.28s cubic-bezier(.2,.8,.2,1),
+    opacity 0.05s;
+}
+
+.frog-tongue.active {
+  opacity: 1;
+}
+
+
+/* ẾCH lớn nhỏ */
+.frog-character.grow1 {
+  transform: translateX(-50%) scale(1.08);
+}
+
+.frog-character.grow2 {
+  transform: translateX(-50%) scale(1.17);
+}
+
+.frog-character.grow3 {
+  transform: translateX(-50%) scale(1.28);
+}
+
+.frog-character.shrink1 {
+  transform: translateX(-50%) scale(.91);
+}
+
+.frog-character.shrink2 {
+  transform: translateX(-50%) scale(.76);
+}
+
+/* popup */
+.frog-message {
+  position: absolute;
+  z-index: 50;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(47,91,68,.25);
+  backdrop-filter: blur(3px);
+}
+
+.frog-message.show {
+  display: flex;
+}
+
+.frog-message-box {
+  background: rgba(255,255,255,.96);
+  border-radius: 25px;
+  padding: 28px 35px;
+  width: min(420px, 75%);
+  box-shadow: 0 12px 35px rgba(0,0,0,.2);
+}
+
+.frog-message-box h2 {
+  color: #47785c;
+  margin: 0 0 10px;
+  font-size: 30px;
+}
+
+.frog-message-box p {
+  color: #66756d;
+  font-size: 18px;
+}
+
+.frog-restart {
+  border: none;
+  background: #79b982;
+  color: white;
+  padding: 11px 25px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.frog-restart:hover {
+  background: #5e9e68;
+}
+
+/* responsive */
+@media(max-width:600px) {
+
+  .frog-game-section {
+    width: 100%;
+    max-width: 100%;
+    margin: 40px auto 50px;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  .frog-game {
+    width: 100%;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    height: 500px;
+    border-radius: 20px;
+    box-sizing: border-box;
+  }
+
+  .frog-question {
+    top: 55px;
+    font-size: 21px;
+    min-width: 0;
+    width: 72%;
+    padding: 11px 15px;
+  }
+
+  .fly-zone {
+    inset: 120px 8px 140px;
+  }
+
+  .fly-body {
+    min-width: 92px;
+    max-width: 135px;
+    padding: 8px 10px;
+    font-size: 14px;
+    border-width: 2px;
+  }
+
+  .vocab-fly {
+    min-height: 55px;
+  }
+
+  .fly-body span {
+    pointer-events: none;
+  }
+
+  .fly-face {
+    font-size: 21px;
+  }
+
+  .frog-character {
+    transform: translateX(-50%) scale(.82);
+  }
+
+  .frog-character.grow1 {
+    transform: translateX(-50%) scale(.90);
+  }
+
+  .frog-character.grow2 {
+    transform: translateX(-50%) scale(.98);
+  }
+
+  .frog-character.grow3 {
+    transform: translateX(-50%) scale(1.06);
+  }
+
+  .lily-pad {
+    width: 205px;
+  }
+}
+
+  .frog-question {
+    top: 55px;
+    font-size: 21px;
+    min-width: 0;
+    width: 72%;
+    padding: 11px 15px;
+  }
+
+  .fly-zone {
+    inset: 120px 8px 140px;
+  }
+
+.fly-body {
+  min-width: 92px;
+  max-width: 135px;
+  padding: 8px 10px;
+  font-size: 14px;
+  border-width: 2px;
+}
+
+.vocab-fly {
+  /* vùng nút đủ lớn để ngón tay dễ bấm */
+  min-height: 55px;
+}
+
+.fly-body span {
+  pointer-events: none;
+}
+
+  .fly-face {
+    font-size: 21px;
+  }
+
+  .frog-character {
+    transform: translateX(-50%) scale(.82);
+  }
+
+  .frog-character.grow1 {
+    transform: translateX(-50%) scale(.90);
+  }
+
+  .frog-character.grow2 {
+    transform: translateX(-50%) scale(.98);
+  }
+
+  .frog-character.grow3 {
+    transform: translateX(-50%) scale(1.06);
+  }
+
+  .lily-pad {
+    width: 205px;
+  }
+}
+
+
+.frog-start-icon {
+  font-size: 70px;
+  margin-bottom: 8px;
+  animation: frogStartBounce 1.2s ease-in-out infinite;
+}
+
+@keyframes frogStartBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.frog-restart {
+  border: none;
+  cursor: pointer;
+  padding: 13px 30px;
+  border-radius: 999px;
+
+  font-size: 17px;
+  font-weight: 800;
+
+  background: #fff;
+  color: #218c74;
+
+  box-shadow:
+    0 5px 0 rgba(0,0,0,.15),
+    0 8px 20px rgba(0,0,0,.15);
+
+  transition: .18s ease;
+}
+
+.frog-restart:hover {
+  transform: translateY(-3px) scale(1.04);
+}
+
+.frog-restart:active {
+  transform: translateY(2px);
+  box-shadow:
+    0 2px 0 rgba(0,0,0,.15);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="">
+      <i class="fa-solid fa-house"></i> Lớp Anh thầy Kết
+    </a>
+  </div>
+  <div class="header-center">
+    Từ vựng bài học
+  </div>
+</header>
+
+<!-- Bộ chọn -->
+<!-- Bộ chọn + Audio -->
+<div class="top-bar">
+
+  <select id="wordList">
+    <option value="1">Set 1</option>
+    <option value="2">Set 2</option>
+    <option value="3">Set 3</option>
+    <option value="4">Set 4</option>
+    <option value="5">Set 5</option>
+    <option value="6">Set 6</option>
+    <option value="7">Set 7</option>
+    <option value="8">Set 8</option>
+    <option value="9">Set 9</option>
+    <option value="10">Set 10</option>
+
+  </select>
+
+  <audio id="lessonAudio" controls>
+    <source src="" type="audio/mpeg">
+  </audio>
+
+</div>
+
+<!-- NÚT HIỆN / ẨN NGHĨA -->
+<div class="toggle-meaning-box">
+  <button id="toggleMeaningBtn" onclick="toggleAllMeanings()">
+    🙈 Ẩn nghĩa
+  </button>
+</div>
+
+
+<script>
+// Bắt sự kiện Enter cho tất cả các ô input trong bài tập
+document.addEventListener("DOMContentLoaded", function() {
+  const exerciseInputs = document.querySelectorAll(".exercise input");
+
+  exerciseInputs.forEach(input => {
+    input.addEventListener("keydown", function(e) {
+      if (e.key === "Enter") {      // Kiểm tra nếu nhấn Enter
+        e.preventDefault();          // Ngăn việc xuống dòng mặc định
+        const checkBtn = this.nextElementSibling; // giả định nút Check ngay sau input
+        if (checkBtn && checkBtn.tagName === "BUTTON") {
+          checkBtn.click();         // kích hoạt nút Check
+        }
+      }
+    });
+  });
+});
+</script>
+
+
+
+<!-- Danh sách từ vựng -->
+<div class="word-list" id="wordContainer"></div>
+
+<!-- Ôn tập -->
+<div class="review-box">
+<div id="progressCounter"
+     style="position:absolute; top:12px; right:18px;
+            font-size:18px; color:#7a4e3e;">
+  Đã biết 0 / 0
+</div>
+<div style="margin:15px 0;">
+
+<button id="btnVNEN"
+        onclick="setMode('vn-en')">
+
+Việt ➜ Anh
+
+</button>
+
+<button id="btnENVN"
+        onclick="setMode('en-vn')">
+
+Anh ➜ Việt
+
+</button>
+
+</div>
+
+  <div id="vietWord">Chọn hiển thị Việt Anh/Anh Việt để bắt đầu</div>
+    
+  <!-- Hiển thị đáp án -->
+<div id="answer" style="font-size:22px;color:#7a4e3e; margin-top:15px; text-align:center; min-height:40px;"></div>
+   
+  <!-- Nút bấm -->
+  <div class="review-buttons" style="margin-top:20px;">
+    <button onclick="know()">Đã biết</button>
+    <button onclick="dontKnow()">Chưa biết</button>
+    <button onclick="nextWord()">Tiếp theo</button>
+  </div>
+
+</div>
+
+<!-- Bài tập -->
+<div class="exercise" id="exercise"></div>
+
+<!-- =====================================================
+     🐸 GAME: ẾCH SĂN RUỒI TỪ VỰNG
+     ===================================================== -->
+
+<section class="frog-game-section">
+
+  <div class="frog-game-title">
+    🐸 Frog Vocabulary Hunt
+  </div>
+
+  <div class="frog-game-subtitle">
+    Ếch hãy ăn đúng con ruồi mang từ tiếng Anh phù hợp với nghĩa!
+  </div>
+
+  <div class="frog-game" id="frogGame">
+
+    <!-- SCORE -->
+    <div class="frog-score" id="frogScore">
+      🔥 Liên tục: 0/10
+    </div>
+
+    <!-- NGHĨA TIẾNG VIỆT -->
+    <div class="frog-question" id="frogQuestion">
+      Chuẩn bị...
+    </div>
+
+    <!-- BONG BÓNG -->
+    <div class="water-bubble b1"></div>
+    <div class="water-bubble b2"></div>
+    <div class="water-bubble b3"></div>
+
+    <!-- 4 CON RUỒI -->
+    <div class="fly-zone" id="flyZone"></div>
+
+    <!-- LƯỠI -->
+    <div class="frog-tongue" id="frogTongue"></div>
+
+    <!-- ẾCH + LÁ SEN -->
+    <div class="frog-character" id="frogCharacter">
+
+      <div class="lily-pad"></div>
+
+      <div class="frog-body">
+
+        <div class="frog-eye left"></div>
+        <div class="frog-eye right"></div>
+
+        <div class="frog-mouth"></div>
+
+      </div>
+
+    </div>
+
+    <!-- END / WIN -->
+    <div class="frog-message show" id="frogMessage">
+  <div class="frog-message-box">
+
+    <div class="frog-start-icon">🐸</div>
+
+    <h2 id="frogMessageTitle">
+      Frog Vocabulary Hunt
+    </h2>
+
+    <p id="frogMessageText">
+      🪰 Hãy chọn đúng con ruồi mang từ tiếng Anh phù hợp với nghĩa được cho.<br><br>
+      🔥 Đúng liên tiếp 10 câu để chiến thắng!<br>
+      ❌ Sai 2 lần liên tiếp sẽ kết thúc game.
+    </p>
+
+    <button
+      class="frog-restart"
+      id="frogStartBtn"
+      onclick="startFrogGame()">
+      ▶️ START GAME
+    </button>
+
+  </div>
+</div>
+
+
+  </div>
+
+</section>
+
+
+<footer>Chúc mừng bạn đã hoàn thành bài học!</footer>
+<script>
+const selectEl = document.getElementById("wordList");
+
+function sortOptionsByNumber() {
+  const opts = Array.from(selectEl.options);
+
+opts.sort((a, b) => {
+
+    const getKey = v => {
+        const m = v.match(/^(\d+)([A-Z]?)$/);
+
+        return {
+            num: parseInt(m[1]),
+            letter: m[2] || ""
+        };
+    };
+
+    const x = getKey(a.value);
+    const y = getKey(b.value);
+
+    if (x.num !== y.num)
+        return x.num - y.num;
+
+    return x.letter.localeCompare(y.letter);
+
+});
+
+  selectEl.innerHTML = "";
+  opts.forEach(o => selectEl.appendChild(o));
+}
+
+// sort ngay khi load
+sortOptionsByNumber();
+
+// sort lại khi mở dropdown
+selectEl.addEventListener("mousedown", sortOptionsByNumber);
+selectEl.addEventListener("touchstart", sortOptionsByNumber);
+</script>
+
+<script>
+
+/********** DATA **********/
+const data = {
+  1: [
+  { en: "a wealth of (phr)", vn: "rất nhiều, sự phong phú/dồi dào về cái gì", tick: false },
+  { en: "access (n/v) /ˈækses/", vn: "sự truy cập, đường vào / tiếp cận", tick: false },
+  { en: "aesthetic (adj/n) /esˈθetɪk/", vn: "thuộc về thẩm mỹ / giá trị thẩm mỹ", tick: false },
+  { en: "alter (v) /ˈɔːltər/", vn: "thay đổi, biến đổi", tick: false },
+  { en: "ancient (adj) /ˈeɪnʃənt/", vn: "cổ kính, cổ xưa", tick: false },
+  { en: "application (n) /ˌæplɪˈkeɪʃn/", vn: "sự ứng dụng, đơn xin", tick: false },
+  { en: "aquifer (n) /ˈækwɪfər/", vn: "tầng chứa nước, lớp đá ngầm chứa nước", tick: false },
+  { en: "archaeologist (n) /ˌɑːrkiˈɑːlədʒɪst/", vn: "nhà khảo cổ học", tick: false },
+  { en: "archaeology (n) /ˌɑːrkiˈɑːlədʒi/", vn: "khảo cổ học", tick: false },
+  { en: "architecturally (adv) /ˌɑːrkɪˈtektʃərəli/", vn: "về mặt kiến trúc", tick: false },
+  { en: "beyond (prep/adv) /bɪˈjɑːnd/", vn: "vượt ra ngoài, vượt xa hơn", tick: false },
+  { en: "bygone (adj/n) /ˈbaɪɡɔːn/", vn: "đã qua, thuộc về quá khứ", tick: false },
+  { en: "carve (v) /kɑːrv/", vn: "trạm khắc, đục đẽo", tick: false },
+  { en: "caste (n) /kæst/", vn: "tầng lớp, đẳng cấp (xã hội)", tick: false },
+  { en: "churn (v) /tʃɜːrn/", vn: "khuấy động, làm xáo trộn", tick: false },
+  { en: "civilisation (n) /ˌsɪvəlaɪˈzeɪʃn/", vn: "nền văn minh", tick: false },
+  { en: "comb (n/v) /koʊm/", vn: "cái lược / chải, lục soát kỹ", tick: false },
+  { en: "commission (v/n) /kəˈmɪʃn/", vn: "ủy nhiệm, đặt làm / nhiệm vụ, tiền hoa hồng", tick: false },
+  { en: "complex (adj/n) /ˈkɑːmpleks/", vn: "phức tạp / khu hợp bộ, quần thể kiến trúc", tick: false },
+  { en: "comprise (v) /kəmˈpraɪz/", vn: "bao gồm, gồm có", tick: false },
+  { en: "construct (v) /kənˈstrʌkt/", vn: "xây dựng", tick: false },
+  { en: "crater (n) /ˈkreɪtər/", vn: "miệng núi lửa, hố lớn", tick: false },
+  { en: "depict (v) /dɪˈpɪkt/", vn: "mô tả, miêu tả, khắc họa", tick: false },
+  { en: "derelict (adj) /ˈderəlɪkt/", vn: "bị bỏ hoang, vô chủ", tick: false },
+  { en: "descend (v) /dɪˈsend/", vn: "đi xuống, hạ xuống", tick: false },
+  { en: "devastating (adj) /ˈdevəsteɪtɪŋ/", vn: "tàn phá, hủy diệt", tick: false },
+  { en: "display (v/n) /dɪˈspleɪ/", vn: "trưng bày, hiển thị / sự trưng bày", tick: false },
+  { en: "distinct (adj) /dɪˈstɪŋkt/", vn: "riêng biệt, rõ rệt, khác biệt", tick: false },
+  { en: "disuse (n/v) /dɪsˈjuːs/", vn: "sự bỏ dùng, tình trạng không sử dụng", tick: false },
+  { en: "divert (v) /daɪˈvɜːrt/", vn: "chuyển hướng (dòng chảy, sự chú ý)", tick: false },
+  { en: "dotted (adj) /ˈdɑːtɪd/", vn: "được rải rác, điểm xuyết", tick: false },
+  { en: "dramatic (adj) /drəˈmætɪk/", vn: "kịch tính, ấn tượng, đột ngột", tick: false },
+  { en: "drought (n) /draʊt/", vn: "hạn hán", tick: false },
+  { en: "dry (adj/v) /draɪ/", vn: "khô ráo / làm khô", tick: false },
+  { en: "dry spell (np) /draɪ spel/", vn: "đợt khô hạn ngắn, thời kỳ khô cằn", tick: false },
+  { en: "during the course of (phr)", vn: "trong suốt quá trình / thời gian của", tick: false },
+  { en: "elaborate (adj/v) /ɪˈlæbərət/", vn: "phức tạp, tỉ mỉ, công phu / trau chuốt", tick: false },
+  { en: "embellish (v) /ɪmˈbelɪʃ/", vn: "trang trí, làm đẹp, tô điểm", tick: false },
+  { en: "embellishment (n) /ɪmˈbelɪʃmənt/", vn: "sự trang trí, họa tiết trang trí", tick: false },
+  { en: "engineering (n) /ˌendʒɪˈnɪrɪŋ/", vn: "ngành kỹ thuật, công trình kỹ thuật", tick: false },
+  { en: "era (n) /ˈɪrə/", vn: "kỷ nguyên, thời đại", tick: false },
+  { en: "far-flung (adj) /ˌfɑːr ˈflʌŋ/", vn: "xa xôi, hẻo lánh, trải rộng", tick: false },
+  { en: "feature (n/v) /ˈfiːtʃər/", vn: "nét đặc trưng / có nét đặc trưng là", tick: false },
+  { en: "finest (adj) /ˈfaɪnɪst/", vn: "tốt nhất, tinh xảo nhất", tick: false },
+  { en: "flock (v/n) /flɑːk/", vn: "tụ tập, lũ lượt kéo đến / bầy, đàn", tick: false },
+  { en: "formation (n) /fɔːrˈmeɪʃn/", vn: "sự hình thành, cấu trúc", tick: false },
+  { en: "former (adj) /ˈfɔːrmər/", vn: "cựu, trước đây", tick: false },
+  { en: "fundamental (adj) /ˌfʌndəˈmentl/", vn: "cơ bản, nền tảng, thiết yếu", tick: false },
+  { en: "gain (v/n) /ɡeɪn/", vn: "đạt được, thu được / lợi ích", tick: false },
+  { en: "gathering (n) /ˈɡæðərɪŋ/", vn: "cuộc tụ họp, sự thu thập", tick: false },
+  { en: "gaze (v/n) /ɡeɪz/", vn: "nhìn chằm chằm / ánh nhìn chằm chằm", tick: false },
+  { en: "geometric pattern (np) /ˌdʒiːəˈmetrɪk ˈpætərn/", vn: "họa tiết hình học", tick: false },
+  { en: "geometry (n) /dʒiˈɑːmətri/", vn: "hình học, hình dạng hình học", tick: false },
+  { en: "glory (n) /ˈɡlɔːri/", vn: "vinh quang, vẻ rực rỡ", tick: false },
+  { en: "groundwater (n) /ˈɡraʊndwɔːtər/", vn: "nước ngầm", tick: false },
+  { en: "hallmark (n) /ˈhɔːlmɑːrk/", vn: "dấu hiệu đặc trưng, xác nhận chất lượng", tick: false },
+  { en: "heyday (n) /ˈheɪdeɪ/", vn: "thời kỳ hoàng kim, thời cực thịnh", tick: false },
+  { en: "honour (n/v) /ˈɑːnər/", vn: "danh dự, tôn kính / tôn vinh", tick: false },
+  { en: "human existence (np) /ˌhjuːmən ɪɡˈzɪstəns/", vn: "sự tồn tại của con người", tick: false },
+  { en: "incarnation (n) /ˌɪnkɑːrˈneɪʃn/", vn: "sự hóa thân, hiện thân", tick: false },
+  { en: "industrial (adj) /ɪnˈdʌstriəl/", vn: "thuộc công nghiệp", tick: false },
+  { en: "ingenuity (n) /ˌɪndʒəˈnuːəti/", vn: "sự khéo léo, tài trí, tính mưu trí", tick: false },
+  { en: "ingenuous (adj) /ɪnˈdʒenjuəs/", vn: "chân thật, ngây thơ, bộc bạch", tick: false },
+  { en: "inhabitant (n) /ɪnˈhæbɪtənt/", vn: "cư dân, người ở", tick: false },
+  { en: "intricate (adj) /ˈɪntrɪkət/", vn: "rắc rối, phức tạp, tinh xảo", tick: false },
+  { en: "irrigate (v) /ˈɪrɪɡeɪt/", vn: "tưới tiêu (đồng ruộng)", tick: false },
+  { en: "irrigation (n) /ˌɪrɪˈɡeɪʃn/", vn: "sự tưới tiêu", tick: false },
+  { en: "low (adj) /loʊ/", vn: "thấp", tick: false },
+  { en: "major (adj) /ˈmeɪdʒər/", vn: "chính, chủ yếu, lớn", tick: false },
+  { en: "majority (n) /məˈdʒɔːrəti/", vn: "đa số, phần lớn", tick: false },
+  { en: "marvel (n/v) /ˈmɑːrvl/", vn: "kỳ quan, điều kỳ diệu / kinh ngạc", tick: false },
+  { en: "medieval (adj) /ˌmediˈiːvl/", vn: "thuộc thời Trung cổ", tick: false },
+  { en: "millennium (n) /mɪˈleniəm/", vn: "thiên niên kỷ", tick: false },
+  { en: "minority (n) /maɪˈnɔːrəti/", vn: "thiểu số, phần nhỏ", tick: false },
+  { en: "monument (n) /ˈmɑːnjumənt/", vn: "đài tưởng niệm, di tích lịch sử", tick: false },
+  { en: "neglect (v/n) /nɪˈɡlekt/", vn: "bỏ mặc, lơ đễnh / sự bỏ mặc", tick: false },
+  { en: "negotiate (v) /nɪˈɡoʊʃieɪt/", vn: "đàm phán, thương lượng / vượt qua (vật cản)", tick: false },
+  { en: "niche (n) /nɪtʃ/", vn: "hốc tường, vị trí thích hợp", tick: false },
+  { en: "overlook (v) /ˌoʊvərˈlʊk/", vn: "bỏ qua, lờ đi / nhìn ra (hướng nhìn)", tick: false },
+  { en: "passage (n) /ˈpæsɪdʒ/", vn: "lối đi, hành廊, đoạn văn", tick: false },
+  { en: "pave (v) /peɪv/", vn: "lát đường, lát đá", tick: false },
+  { en: "pavilion (n) /pəˈvɪliən/", vn: "gian gian hàng, lầu đứng ngắm cảnh", tick: false },
+  { en: "pillar (n) /ˈpɪlər/", vn: "cột trụ", tick: false },
+  { en: "pond (n) /pɑːnd/", vn: "ao, hồ nhỏ", tick: false },
+  { en: "positioned (adj) /pəˈzɪʃənd/", vn: "được định vị, được đặt ở vị trí", tick: false },
+  { en: "preserve (v) /prɪˈzɜːrv/", vn: "bảo tồn, giữ gìn", tick: false },
+  { en: "pristine (adj) /ˈprɪstiːn/", vn: "nguyên sơ, tươi nguyên, chưa bị hỏng", tick: false },
+  { en: "recede (v) /rɪˈsiːd/", vn: "rút xuống, lùi xa dần", tick: false },
+  { en: "relentless (adj) /rɪˈlentləs/", vn: "không ngừng nghỉ, tàn nhẫn, gay gắt", tick: false },
+  { en: "renowned for (phr) /rɪˈnaʊnd fɔːr/", vn: "nổi tiếng về cái gì", tick: false },
+  { en: "reservoir (n) /ˈrezərvwɑːr/", vn: "hồ chứa nước", tick: false },
+  { en: "restoration (n) /ˌrestəˈreɪʃn/", vn: "sự phục hồi, trùng tu", tick: false },
+  { en: "restore (v) /rɪˈstɔːr/", vn: "khôi phục, trùng tu", tick: false },
+  { en: "Richter scale (np) /ˈrɪktər skeɪl/", vn: "thang đo Richter (độ chấn động động đất)", tick: false },
+  { en: "ruin (n/v) /ˈruːɪn/", vn: "tàn tích, sự đổ nát / phá hủy", tick: false },
+  { en: "sculpture (n) /ˈskʌlptʃər/", vn: "tác phẩm điêu khắc, tượng", tick: false },
+  { en: "shade (n/v) /ʃeɪd/", vn: "bóng râm / che bóng râm", tick: false },
+  { en: "shelter (n/v) /ˈʃeltər/", vn: "nơi trú ẩn / che chở", tick: false },
+  { en: "sheltered (adj) /ˈʃeltərd/", vn: "được che chở, yên tĩnh", tick: false },
+  { en: "shrine (n) /ʃraɪn/", vn: "điện thờ, miếu thờ", tick: false },
+  { en: "side (n) /saɪd/", vn: "mặt, phía, bên", tick: false },
+  { en: "significance (n) /sɪɡˈnɪfɪkəns/", vn: "tầm quan trọng, ý nghĩa", tick: false },
+  { en: "silt (n/v) /sɪlt/", vn: "phù sa, bùn / nghẽn bùn", tick: false },
+  { en: "site (n) /saɪt/", vn: "chỗ, địa điểm, công trường", tick: false },
+  { en: "sloping (adj) /ˈsloʊpɪŋ/", vn: "dốc, nghiêng", tick: false },
+  { en: "spectacular (adj) /spekˈtækjələr/", vn: "ngoạn mục, hùng vĩ", tick: false },
+  { en: "state (n/v) /steɪt/", vn: "trạng thái, tiểu bang / phát biểu", tick: false },
+  { en: "steep (adj) /stiːp/", vn: "dốc đứng", tick: false },
+  { en: "stepwell (n) /ˈstepwel/", vn: "giếng bậc thang (công trình thủy lợi cổ ở Ấn Độ)", tick: false },
+  { en: "storey (n) /ˈstɔːri/", vn: "tầng (của tòa nhà)", tick: false },
+  { en: "striking (adj) /ˈstraɪkɪŋ/", vn: "nổi bật, gây ấn tượng mạnh", tick: false },
+  { en: "stunning (adj) /ˈstʌnɪŋ/", vn: "lộng lẫy, ngỡ ngàng, tuyệt đẹp", tick: false },
+  { en: "suffer (v) /ˈsʌfər/", vn: "chịu đựng, chịu tổn thất", tick: false },
+  { en: "survival (n) /sərˈvaɪvl/", vn: "sự sống còn", tick: false },
+  { en: "survive (v) /sərˈvaɪv/", vn: "sống sót, tồn tại qua", tick: false },
+  { en: "survivor (n) /sərˈvaɪvər/", vn: "người sống sót", tick: false },
+  { en: "tank (n) /tæŋk/", vn: "bể chứa nước, xe tăng", tick: false },
+  { en: "temple (n) /ˈtempl/", vn: "đền thờ, ngôi chùa", tick: false },
+  { en: "terrace (n) /ˈterəs/", vn: "sân hiên, ruộng bậc thang", tick: false },
+  { en: "tier (n) /tɪr/", vn: "tầng, lớp (được xếp chồng)", tick: false },
+  { en: "undergo (v) /ˌʌndərˈɡoʊ/", vn: "trải qua, chịu đựng", tick: false },
+  { en: "unique (adj) /juˈniːk/", vn: "độc nhất, độc đáo", tick: false },
+  { en: "utilitarian (adj) /ˌjuːtɪlɪˈteriən/", vn: "thiết thực, thực dụng", tick: false },
+  { en: "via (prep) /ˈvaɪə/", vn: "thông qua, qua", tick: false },
+  { en: "water table (np) /ˈwɔːtər teɪbl/", vn: "mực nước ngầm", tick: false },
+  { en: "well (n) /wel/", vn: "giếng nước", tick: false },
+  { en: "wonder (n/v) /ˈwʌndər/", vn: "kỳ quan, điều kỳ diệu / tự hỏi", tick: false },
+  { en: "worship (v/n) /ˈwɜːrʃɪp/", vn: "thờ cúng, tôn sùng / sự thờ cúng", tick: false }
+
+],
+
+2: [
+  { en: "amorphous (adj) /əˈmɔːrfəs/", vn: "vô định hình, không có hình dáng rõ ràng", tick: false },
+  { en: "analyst (n) /ˈænəlɪst/", vn: "nhà phân tích", tick: false },
+  { en: "arise (v) /əˈraɪz/", vn: "nảy sinh, phát sinh, xuất hiện", tick: false },
+  { en: "commodity (n) /kəˈmɑːdəti/", vn: "hàng hóa, thương phẩm", tick: false },
+  { en: "domestic (adj) /dəˈmestɪk/", vn: "trong nước, nội địa, thuộc gia đình", tick: false },
+  { en: "enterprise (n) /ˈentərpraɪz/", vn: "doanh nghiệp, tổ chức kinh doanh, dự án lớn", tick: false },
+  { en: "enterprising (adj) /ˈentərpraɪzɪŋ/", vn: "mạnh dạn, dám nghĩ dám làm", tick: false },
+  { en: "entrepreneur (n) /ˌɑːntrəprəˈnɜːr/", vn: "nhà khởi nghiệp, doanh nhân", tick: false },
+  { en: "estimate (v/n) /ˈestɪmeɪt/", vn: "ước tính, đánh giá / sự ước tính", tick: false },
+  { en: "exclusive (adj) /ɪkˈskluːsɪv/", vn: "độc quyền, riêng biệt, dành riêng", tick: false },
+  { en: "extent (n) /ɪkˈstent/", vn: "mức độ, quy mô, phạm vi", tick: false },
+  { en: "fragment (n/v) /ˈfræɡmənt/", vn: "mảnh vỡ, khúc, đoạn / vỡ ra từng mảnh", tick: false },
+  { en: "fragmentation (n) /ˌfræɡmenˈteɪʃn/", vn: "sự manh mún, sự phân rã thành mảnh nhỏ", tick: false },
+  { en: "hidden (adj) /ˈhɪdn/", vn: "ẩn giấu, ngầm", tick: false },
+  { en: "hide (v) /haɪd/", vn: "che giấu, ẩn nấp", tick: false },
+  { en: "institutionalised (adj) /ˌɪnstɪˈtuːʃənəlaɪzd/", vn: "được thể chế hóa, được chuẩn hóa thành quy định", tick: false },
+  { en: "measurement (n) /ˈmeʒərmənt/", vn: "sự đo lường, kích thước", tick: false },
+  { en: "obscure (adj/v) /əbˈskjʊr/", vn: "mờ nhạt, ít người biết / làm mờ, che khuất", tick: false },
+  { en: "precise (adj) /prɪˈsaɪs/", vn: "chính xác, rõ ràng", tick: false },
+  { en: "quote (v/n) /kwoʊt/", vn: "trích dẫn, báo giá / lời trích dẫn", tick: false },
+  { en: "resident (n/adj) /ˈrezɪdənt/", vn: "cư dân / trú ngụ, thường trú", tick: false },
+  { en: "statistical (adj) /stəˈtɪstɪkl/", vn: "thuộc về thống kê", tick: false },
+  { en: "underestimate (v) /ˌʌndərˈestɪmeɪt/", vn: "đánh giá thấp, coi nhẹ", tick: false },
+  { en: "valid (adj) /ˈvælɪd/", vn: "có hiệu lực, hợp lệ, có cơ sở vững chắc", tick: false },
+  { en: "a market-driven economy (np)", vn: "nền kinh tế vận hành theo thị trường", tick: false },
+  { en: "a political system (np)", vn: "hệ thống chính trị", tick: false },
+  { en: "affluent (adj) /ˈæfluənt/", vn: "giàu có, thịnh vượng, dồi dào", tick: false },
+  { en: "agriculture (n) /ˈæɡrɪkʌltʃər/", vn: "nông nghiệp", tick: false },
+  { en: "alight (v) /əˈlaɪt/", vn: "bắt gặp, đậu xuống, hạ cánh", tick: false },
+  { en: "alight on (phr v)", vn: "tình cờ chú ý đến, đậu xuống cái gì", tick: false },
+  { en: "anthropological (adj) /ˌænθrəpəˈlɑːdʒɪkl/", vn: "thuộc nhân học / nhân loại học", tick: false },
+  { en: "anthropology (n) /ˌænθrəˈpɑːlədʒi/", vn: "nhân học, nhân loại học", tick: false },
+  { en: "appraisal (n) /əˈpreɪzl/", vn: "sự định giá, sự đánh giá", tick: false },
+  { en: "appraise (v) /əˈpreɪz/", vn: "định giá, đánh giá chất lượng", tick: false },
+  { en: "bacterium (n) /bækˈtɪriəm/", vn: "vi khuẩn (số ít)", tick: false },
+  { en: "bacteria (n) /bækˈtɪriə/", vn: "vi khuẩn (số nhiều)", tick: false },
+  { en: "be faced with sth (phr)", vn: "đối mặt với cái gì", tick: false },
+  { en: "blank (adj/n) /blæŋk/", vn: "trống rỗng, không ghi chép / khoảng trống", tick: false },
+  { en: "boiled water (np) /bɔɪld ˈwɔːtər/", vn: "nước đã đun sôi", tick: false },
+  { en: "burst (v/n) /bɜːrst/", vn: "nổ tung, bùng phát / sự bùng nổ", tick: false },
+  { en: "cause (n/v) /kɔːz/", vn: "nguyên nhân, lý do / gây ra", tick: false },
+  { en: "class (n) /klæs/", vn: "giai cấp, tầng lớp xã hội, lớp học", tick: false },
+  { en: "coal (n) /koʊl/", vn: "than đá", tick: false },
+  { en: "combination (n) /ˌkɑːmbɪˈneɪʃn/", vn: "sự kết hợp, sự phối hợp", tick: false },
+  { en: "come about (phr v)", vn: "xảy ra, xảy đến", tick: false },
+  { en: "community (n) /kəˈmjuːnəti/", vn: "cộng đồng", tick: false },
+  { en: "convince (v) /kənˈvɪns/", vn: "thuyết phục", tick: false },
+  { en: "criterion (n) /kraɪˈtɪriən/", vn: "tiêu chí (số ít)", tick: false },
+  { en: "criteria (n) /kraɪˈtɪriə/", vn: "các tiêu chí (số nhiều)", tick: false },
+  { en: "decline (v/n) /dɪˈklaɪn/", vn: "suy giảm, từ chối / sự suy giảm", tick: false },
+  { en: "deduct (v) /dɪˈdʌkt/", vn: "trừ đi, khấu trừ", tick: false },
+  { en: "deduction (n) /dɪˈdʌkʃn/", vn: "sự khấu trừ, sự suy luận", tick: false },
+  { en: "detective (n) /dɪˈtektɪv/", vn: "trinh thám, thám tử", tick: false },
+  { en: "distinguish (v) /dɪˈstɪŋɡwɪʃ/", vn: "phân biệt, làm nổi bật", tick: false },
+  { en: "distinguished (adj) /dɪˈstɪŋɡwɪʃt/", vn: "kiệt xuất, lỗi lạc, ưu tú", tick: false },
+  { en: "drive (v/n) /draɪv/", vn: "thúc đẩy, dẫn dắt / động lực, cuộc vận động", tick: false },
+  { en: "eccentric (adj/n) /ɪkˈsentrɪk/", vn: "kập khiễng, kỳ lạ, lập dị / người lập dị", tick: false },
+  { en: "enigma (n) /ɪˈnɪɡmə/", vn: "bí ẩn, điều khó hiểu", tick: false },
+  { en: "environmental conditions (np)", vn: "các điều kiện môi trường", tick: false },
+  { en: "explanation (n) /ˌekspləˈneɪʃn/", vn: "lời giải thích, sự giải thích", tick: false },
+  { en: "face sth (v) /feɪs/", vn: "đối mặt với cái gì", tick: false },
+  { en: "flourish (v) /ˈflɜːrɪʃ/", vn: "hưng thịnh, phát triển mạnh mẽ", tick: false },
+  { en: "fuel (n/v) /ˈfjuːəl/", vn: "nhiên liệu / cung cấp nhiên liệu, tiếp sức", tick: false },
+  { en: "gain (v/n) /ɡeɪn/", vn: "đạt được, tăng lên / lợi ích", tick: false },
+  { en: "give way to (phr)", vn: "nhường chỗ cho, bị thay thế bởi", tick: false },
+  { en: "goods (n) /ɡʊdz/", vn: "hàng hóa", tick: false },
+  { en: "halve (v) /hæv/", vn: "giảm một nửa, chia đôi", tick: false },
+  { en: "historian (n) /hɪˈstɔːriən/", vn: "nhà sử học", tick: false },
+  { en: "in rural areas (phr)", vn: "ở khu vực nông thôn", tick: false },
+  { en: "industrial (adj) /ɪnˈdʌstriəl/", vn: "thuộc công nghiệp", tick: false },
+  { en: "industrialise (v) /ɪnˈdʌstriəlaɪz/", vn: "công nghiệp hóa", tick: false },
+  { en: "infant (n) /ˈɪnfənt/", vn: "trẻ sơ sinh, trẻ dưới 1 tuổi", tick: false },
+  { en: "ingredient (n) /ɪnˈɡriːdiənt/", vn: "thành phần, nguyên liệu", tick: false },
+  { en: "labour (n) /ˈleɪbər/", vn: "lao động, nhân lực", tick: false },
+  { en: "lack of sth (np)", vn: "sự thiếu hụt cái gì", tick: false },
+  { en: "lack sth (v)", vn: "thiếu cái gì", tick: false },
+  { en: "malaria (n) /məˈleriə/", vn: "bệnh sốt rét", tick: false },
+  { en: "mass-produced (adj) /ˌmæs prəˈduːst/", vn: "được sản xuất hàng loạt", tick: false },
+  { en: "middle-class (adj) /ˌmɪdl ˈklæs/", vn: "thuộc tầng lớp trung lưu", tick: false },
+  { en: "missing (adj) /ˈmɪsɪŋ/", vn: "thất lạc, mất tích, thiếu", tick: false },
+  { en: "mortal (adj/n) /ˈmɔːrtl/", vn: "phải chết, gây chết người / con người", tick: false },
+  { en: "mortality (n) /mɔːrˈtæləti/", vn: "tỷ lệ tử vong, sự tử vong", tick: false },
+  { en: "notable (adj) /ˈnoʊtəbl/", vn: "đáng chú ý, nổi bật", tick: false },
+  { en: "object (n/v) /ˈɑːbdʒekt/", vn: "vật thể, mục tiêu / phản đối (~ to sth)", tick: false },
+  { en: "plus (prep/adj/n) /plʌs/", vn: "cộng thêm / cộng, thêm vào / điểm cộng", tick: false },
+  { en: "professor (n) /prəˈfesər/", vn: "giáo sư", tick: false },
+  { en: "propose (v) /prəˈpoʊz/", vn: "đề xuất, cầu hôn", tick: false },
+  { en: "puzzle (n/v) /ˈpʌzl/", vn: "câu đố, bí ẩn / làm đau đầu, làm bối rối", tick: false },
+  { en: "revolution (n) /ˌrevəˈluːʃn/", vn: "cuộc cách mạng", tick: false },
+  { en: "rural (adj) /ˈrʊrəl/", vn: "nông thôn", tick: false },
+  { en: "sanitation (n) /ˌsænɪˈteɪʃn/", vn: "hệ thống vệ sinh dịch tễ, vệ sinh môi trường", tick: false },
+  { en: "skeptic (n) /ˈskeptɪk/", vn: "người hoài nghi", tick: false },
+  { en: "skeptical (adj) /ˈskeptɪkl/", vn: "hoài nghi, nghi ngờ", tick: false },
+  { en: "skepticism (n) /ˈskeptɪsɪzəm/", vn: "sự hoài nghi", tick: false },
+  { en: "static (adj) /ˈstætɪk/", vn: "tĩnh, không thay đổi, đứng yên", tick: false },
+  { en: "statistic (n) /stəˈtɪstɪk/", vn: "số liệu thống kê", tick: false },
+  { en: "strengthen (v) /ˈstreŋθn/", vn: "củng cố, làm cho mạnh mẽ hơn", tick: false },
+  { en: "strike (v/n) /straɪk/", vn: "đánh, đình công, xảy ra bất ngờ / cuộc đình công", tick: false },
+  { en: "succumb to sth (phr v) /səˈkʌm/", vn: "đầu hàng, chịu thua, qua đời vì (bệnh tật)", tick: false },
+  { en: "sudden (adj) /ˈsʌdn/", vn: "đột ngột, bất ngờ", tick: false },
+  { en: "sufficient (adj) /səˈfɪʃnt/", vn: "đầy đủ, thỏa đáng", tick: false },
+  { en: "take off (phr v)", vn: "cất cánh, cởi ra, phát triển nhanh chóng", tick: false },
+  { en: "theoretical (adj) /ˌθiːəˈretɪkl/", vn: "thuộc lý thuyết, mang tính lý thuyết", tick: false },
+  { en: "theory (n) /ˈθiːəri/", vn: "lý thuyết, học thuyết", tick: false },
+  { en: "urban (adj) /ˈɜːrbən/", vn: "thuộc đô thị, thành thị", tick: false },
+  { en: "urban populations (np)", vn: "dân số đô thị", tick: false },
+  { en: "virus (n) /ˈvaɪrəs/", vn: "vi-rút", tick: false },
+  { en: "wary (adj) /ˈweri/", vn: "cảnh giác, thận trọng (~ of sth)", tick: false },
+  { en: "widespread (adj) /ˌwaɪdˈspred/", vn: "lan rộng, phổ biến", tick: false },
+  { en: "willing (adj) /ˈwɪlɪŋ/", vn: "sẵn lòng, tự nguyện (~ to do sth)", tick: false },
+  { en: "wipe out (phr v)", vn: "xóa sổ, tiêu diệt hoàn toàn", tick: false },
+  { en: "wonder (v/n) /ˈwʌndər/", vn: "tự hỏi, băn khoăn / kỳ quan, sự kỳ diệu", tick: false },
+  { en: "world-changing (adj)", vn: "thay đổi thế giới", tick: false },
+  { en: "wrestle (v) /ˈresl/", vn: "vật lộn, vật lộn đấu tranh (~ with sth)", tick: false }
+  ],
+
+3: [
+  { en: "abandon (v) /əˈbændən/", vn: "từ bỏ, ruồng bỏ, bỏ hoang", tick: false },
+  { en: "advent (n) /ˈædvent/", vn: "sự ra đời, sự xuất hiện (của một sự kiện/công nghệ lớn)", tick: false },
+  { en: "agent (n) /ˈeɪdʒənt/", vn: "tác nhân, đại lý, môi giới", tick: false },
+  { en: "antibacterial (adj) /ˌæntibaɪkˈtɪriəl/", vn: "kháng khuẩn", tick: false },
+  { en: "antiseptic (adj/n) /ˌæntiˈseptɪk/", vn: "chống trùng, sát khuẩn / chất sát trùng", tick: false },
+  { en: "aristocrat (n) /əˈrɪstəkræt/", vn: "quy tộc, quý phái", tick: false },
+  { en: "bear - bore - borne (v) /ber - bɔːr - bɔːrn/", vn: "chịu đựng, sinh ra, mang vác", tick: false },
+  { en: "breast (n) /brest/", vn: "ngực, vú", tick: false },
+  { en: "civilisation (n) /ˌsɪvəlaɪˈzeɪʃn/", vn: "nền văn minh", tick: false },
+  { en: "clipper (n) /ˈklɪpər/", vn: "thuyền buồm nhanh (thế kỷ 19), dụng cụ cắt tỉa", tick: false },
+  { en: "coincidence (n) /koʊˈɪnsədəns/", vn: "sự trùng hợp ngẫu nhiên", tick: false },
+  { en: "commercial (adj/n) /kəˈmɜːrʃl/", vn: "thuộc thương mại / quảng cáo (TV, Radio)", tick: false },
+  { en: "compel (v) /kəmˈpel/", vn: "bắt buộc, cưỡng chế", tick: false },
+  { en: "contention (n) /kənˈtenʃn/", vn: "sự tranh cãi, luận điểm tranh luận", tick: false },
+  { en: "conviction (n) /kənˈvɪkʃn/", vn: "sự tin tưởng mạnh mẽ, phán quyết có tội", tick: false },
+  { en: "deduce (v) /dɪˈduːs/", vn: "suy luận, diễn dịch", tick: false },
+  { en: "deducible (adj) /dɪˈduːsəbl/", vn: "có thể suy luận ra được", tick: false },
+  { en: "dig (v/n) /dɪɡ/", vn: "đào xới / sự đào xới, khai quật", tick: false },
+  { en: "dip (v/n) /dɪp/", vn: "dầm, nhúng, giảm nhẹ / sự sụt giảm", tick: false },
+  { en: "distinctly (adv) /dɪˈstɪŋktli/", vn: "một cách rõ ràng, rành rọt", tick: false },
+  { en: "dysentery (n) /ˈdɪsənteəri/", vn: "bệnh kiết lỵ", tick: false },
+  { en: "entity (n) /ˈentəti/", vn: "thực thể, sự tồn tại độc lập", tick: false },
+  { en: "essence (n) /ˈesns/", vn: "bản chất, cốt lõi, tinh chất", tick: false },
+  { en: "estimate (v/n) /ˈestɪmeɪt/", vn: "ước tính / sự ước tính", tick: false },
+  { en: "extraordinary (adj) /ɪkˈstrɔːrdəneri/", vn: "phi thường, kỳ lạ, đặc biệt", tick: false },
+  { en: "forge (v/n) /fɔːrdʒ/", vn: "rèn luyện, làm giả / lò rèn", tick: false },
+  { en: "forge ahead with something (phr v)", vn: "tiến lên phía trước, tiến triển nhanh chóng với cái gì", tick: false },
+  { en: "gin (n) /dʒɪn/", vn: "rượu gin, máy tách hạt bông", tick: false },
+  { en: "grip (v/n) /ɡrɪp/", vn: "nắm chặt, thu hút sự chú ý / sự nắm chặt", tick: false },
+  { en: "in turn (phr)", vn: "kết quả là, đến lượt", tick: false },
+  { en: "incidence (n) /ˈɪnsədəns/", vn: "tỷ lệ mắc bệnh, sự xuất hiện", tick: false },
+  { en: "infant (n) /ˈɪnfənt/", vn: "trẻ sơ sinh, trẻ nhỏ", tick: false },
+  { en: "infect (v) /ɪnˈfekt/", vn: "lây nhiễm, truyền nhiễm", tick: false },
+  { en: "infection (n) /ɪnˈfekʃn/", vn: "sự nhiễm trùng, sự lây nhiễm", tick: false },
+  { en: "infectious (adj) /ɪnˈfekʃəs/", vn: "có tính lây nhiễm, truyền nhiễm", tick: false },
+  { en: "jet (n) /dʒet/", vn: "máy bay phản lực, dòng tia (nước, khí)", tick: false },
+  { en: "labour-saving (adj) /ˈleɪbər seɪvɪŋ/", vn: "tiết kiệm sức lao động", tick: false },
+  { en: "literacy (n) /ˈlɪtərəsi/", vn: "trình độ biết đọc biết viết, năng lực hiểu biết", tick: false },
+  { en: "literary (adj) /ˈlɪtərəri/", vn: "thuộc văn học, có tính văn chương", tick: false },
+  { en: "loose (adj/v) /luːs/", vn: "lỏng lẻo, rải rác / nới lỏng", tick: false },
+  { en: "malt (n) /mɔːlt/", vn: "mạch nha", tick: false },
+  { en: "mass (n/adj) /mæs/", vn: "khối, số đông, đại chúng / hàng loạt", tick: false },
+  { en: "mortality (n) /mɔːrˈtæləti/", vn: "sự tử vong, tỷ lệ tử vong", tick: false },
+  { en: "motivation (n) /ˌmoʊtɪˈveɪʃn/", vn: "động lực, sự thúc đẩy", tick: false },
+  { en: "out of work (phr)", vn: "thất nghiệp", tick: false },
+  { en: "output (n) /ˈaʊtpʊt/", vn: "sản lượng, công suất đầu ra", tick: false },
+  { en: "phenomenon (n) /fəˈnɑːmɪnən/", vn: "hiện tượng (số ít)", tick: false },
+  { en: "phenomena (n) /fəˈnɑːmɪnə/", vn: "các hiện tượng (số nhiều)", tick: false },
+  { en: "prevalence (n) /ˈprevələns/", vn: "sự phổ biến, sự thịnh hành", tick: false },
+  { en: "prevalent (adj) /ˈprevələnt/", vn: "phổ biến, thịnh hành", tick: false },
+  { en: "primitive (adj) /ˈprɪmətɪv/", vn: "nguyên thủy, sơ khai", tick: false },
+  { en: "profound (adj) /prəˈfaʊnd/", vn: "sâu sắc, uyên thâm, tác động lớn", tick: false },
+  { en: "purify (v) /ˈpjʊrɪfaɪ/", vn: "làm sạch, thanh lọc, tinh chế", tick: false },
+  { en: "religious conviction (np)", vn: "dĩ tín tôn giáo, niềm tin tôn giáo vững chắc", tick: false },
+  { en: "reveal (v) /rɪˈviːl/", vn: "bộc lộ, tiết lộ, phát hiện", tick: false },
+  { en: "sanitation (n) /ˌsænɪˈteɪʃn/", vn: "hệ thống vệ sinh dịch tễ, điều kiện vệ sinh", tick: false },
+  { en: "segment (n/v) /ˈseɡmənt/", vn: "phân đoạn, mảng, phần / chia đoạn", tick: false },
+  { en: "sip (v/n) /sɪp/", vn: "nhấp từng ngụm / ngụm nhỏ", tick: false },
+  { en: "soak (v) /soʊk/", vn: "ngâm, làm ướt sũng", tick: false },
+  { en: "subsequent (adj) /ˈsʌbsɪkwənt/", vn: "xảy ra sau, tiếp theo", tick: false },
+  { en: "surgery (n) /ˈsɜːrdʒəri/", vn: "phẫu thuật, ca mổ", tick: false },
+  { en: "surgical (adj) /ˈsɜːrdʒɪkl/", vn: "thuộc phẫu thuật", tick: false },
+  { en: "tax (n/v) /tæks/", vn: "thuế / đánh thuế", tick: false },
+  { en: "trade (n/v) /treɪd/", vn: "thương mại, buôn bán / giao dịch", tick: false },
+  { en: "traverse (v) /trəˈvɜːrs/", vn: "đi qua, vượt qua (một vùng đất/địa hình)", tick: false }
+  ],
+
+4: [
+  { en: "acreage (n) /ˈeɪkərɪdʒ/", vn: "diện tích đất (tính theo mẫu Anh/acre)", tick: false },
+  { en: "adjunct (n/adj) /ˈædʒʌŋkt/", vn: "phần phụ thuộc, đồ bổ sung / phụ thuộc, bổ bổ trợ", tick: false },
+  { en: "average (adj/n/v) /ˈævərɪdʒ/", vn: "trung bình / mức trung bình / đạt mức trung bình", tick: false },
+  { en: "blaze (n/v) /bleɪz/", vn: "ngọn lửa lớn, đám cháy dữ dội / cháy bùng bùng", tick: false },
+  { en: "contain (v) /kənˈteɪn/", vn: "chứa đựng, kiểm soát/khống chế (đám cháy/dịch bệnh)", tick: false },
+  { en: "decade (n) /ˈdekeɪd/", vn: "thập kỷ (10 năm)", tick: false },
+  { en: "eradication (n) /ɪˌrædɪˈkeɪʃn/", vn: "sự diệt trừ, sự xóa bỏ hoàn toàn", tick: false },
+  { en: "erratically (adv) /ɪˈrætɪkli/", vn: "một cách thất thường, không dự đoán được", tick: false },
+  { en: "explanation (n) /ˌekspləˈneɪʃn/", vn: "lời giải thích, sự giải thích", tick: false },
+  { en: "flame (n/v) /fleɪm/", vn: "ngọn lửa / bốc cháy", tick: false },
+  { en: "halt (v/n) /hɔːlt/", vn: "tạm dừng, ngăn chặn / sự tạm dừng", tick: false },
+  { en: "hard (adj/adv) /hɑːrd/", vn: "cứng, khắc nghiệt, gay gắt / mãnh liệt, chăm chỉ", tick: false },
+  { en: "intensity (n) /ɪnˈtensəti/", vn: "độ mạnh, cường độ, tính dữ dội", tick: false },
+  { en: "megafire (n) /ˈmeɡəfaɪər/", vn: "siêu thảm họa cháy rừng", tick: false },
+  { en: "menace (n/v) /ˈmenəs/", vn: "mối đe dọa, hiểm họa / đe dọa", tick: false },
+  { en: "oversupply (n/v) /ˌoʊvərsəˈplaɪ/", vn: "sự cung vượt quá cầu, lượng dư thừa / cung cấp quá mức", tick: false },
+  { en: "precipitation (n) /prɪˌsɪpɪˈteɪʃn/", vn: "lượng mưa, sự giọt nước rơi (mưa, tuyết, sương)", tick: false },
+  { en: "siege (n/v) /siːdʒ/", vn: "sự bao vây, sự phong tỏa / bao vây", tick: false },
+  { en: "squad (n) /skwɑːd/", vn: "đội, tổ (cứu hỏa, cảnh sát, thể thao)", tick: false },
+  { en: "state (n/v) /steɪt/", vn: "trạng thái, tiểu bang / phát biểu, tuyên bố", tick: false },
+  { en: "tinder (n) /ˈtɪndər/", vn: "bùi nhùi, vật dễ cháy", tick: false },
+  { en: "underbrush (n) /ˈʌndərbrʌʃ/", vn: "bụi cây thấp, tầng cây bụi (trong rừng)", tick: false },
+  { en: "unintentional (adj) /ˌʌnɪnˈtenʃənl/", vn: "không cố ý, vô tình", tick: false },
+  { en: "volcano (n) /vɑːlˈkeɪnoʊ/", vn: "núi lửa", tick: false },
+  { en: "wildfire (n) /ˈwaɪldfaɪər/", vn: "cháy rừng (cháy lan nhanh)", tick: false }
+  ],
+
+5: [
+  { en: "actively (adv) /ˈæktɪvli/", vn: "một cách chủ động, tích cực", tick: false },
+  { en: "adapt to (phr v) /əˈdæpt tuː/", vn: "thích nghi với", tick: false },
+  { en: "agile (adj) /ˈædʒl/", vn: "nhanh nhẹn, lanh lợi, linh hoạt", tick: false },
+  { en: "as for (phr)", vn: "về phần, đối với", tick: false },
+  { en: "as to (phr)", vn: "về mặt, liên quan tới", tick: false },
+  { en: "associated with (phr)", vn: "liên quan tới, gắn liền với", tick: false },
+  { en: "assumption (n) /əˈsʌmpʃn/", vn: "giả định, sự cho là đúng", tick: false },
+  { en: "astonishing (adj) /əˈstɑːnɪʃɪŋ/", vn: "đáng kinh ngạc, gây sửng sốt", tick: false },
+  { en: "astronaut (n) /ˈæstrənɔːt/", vn: "phi hành gia", tick: false },
+  { en: "attempt (n/v) /əˈtempt/", vn: "sự nỗ lực, cố gắng / nỗ lực làm gì", tick: false },
+  { en: "availability (n) /əˌveɪləˈbɪləti/", vn: "mức độ sẵn có, tính khả dụng", tick: false },
+  { en: "barrel (n) /ˈbærəl/", vn: "thùng tròn (chứa chất lỏng/dầu)", tick: false },
+  { en: "bedridden (adj) /ˈbedrɪdn/", vn: "liệt giường, nằm liệt giường", tick: false },
+  { en: "behave (v) /bɪˈheɪv/", vn: "cư xử, hành xử", tick: false },
+  { en: "behaviour (n) /bɪˈheɪvjər/", vn: "hành vi, cách ứng xử", tick: false },
+  { en: "benefit (n/v) /ˈbenɪfɪt/", vn: "lợi ích / có lợi cho, hưởng lợi", tick: false },
+  { en: "breakthrough (n) /ˈbreɪkθruː/", vn: "bước đột phá", tick: false },
+  { en: "build up (phr v)", vn: "tích tụ, gia tăng, xây dựng dần", tick: false },
+  { en: "calcium (n) /ˈkælsiəm/", vn: "canxi", tick: false },
+  { en: "calculate (v) /ˈkælkjuleɪt/", vn: "tính toán", tick: false },
+  { en: "calorie (n) /ˈkæləri/", vn: "calo (đơn vị năng lượng)", tick: false },
+  { en: "capable of (phr)", vn: "có khả năng làm gì", tick: false },
+  { en: "capacity (n) /kəˈpæsəti/", vn: "sức chứa, dung tích, năng lực", tick: false },
+  { en: "case (n) /keɪs/", vn: "trường hợp, ca bệnh, vụ việc", tick: false },
+  { en: "centimetre (n) /ˈsentɪmiːtər/", vn: "xen-ti-mét (cm)", tick: false },
+  { en: "challenge (n/v) /ˈtʃælɪndʒ/", vn: "thử thách / thách thức", tick: false },
+  { en: "cholesterol (n) /kəˈlestərɔːl/", vn: "cholesterol (chất béo trong máu)", tick: false },
+  { en: "climate change (np) /ˈklaɪmət tʃeɪndʒ/", vn: "biến đổi khí hậu", tick: false },
+  { en: "colleague (n) /ˈkɑːliːɡ/", vn: "đồng nghiệp", tick: false },
+  { en: "comparative (adj) /kəmˈpærətɪv/", vn: "so sánh, tương đối", tick: false },
+  { en: "condition (n) /kənˈdɪʃn/", vn: "điều kiện, tình trạng (sức khỏe/môi trường)", tick: false },
+  { en: "conscious (adj) /ˈkɑːnʃəs/", vn: "có ý thức, tỉnh táo, nhận biết", tick: false },
+  { en: "consequence (n) /ˈkɑːnsɪkwens/", vn: "hậu quả, hệ quả", tick: false },
+  { en: "conservation efforts (np)", vn: "các nỗ lực bảo tồn", tick: false },
+  { en: "constantly (adv) /ˈkɑːnstəntli/", vn: "liên tục, không ngừng", tick: false },
+  { en: "creative (adj) /kriˈeɪtɪv/", vn: "sáng tạo", tick: false },
+  { en: "creativity (n) /ˌkriːeɪˈtɪvəti/", vn: "sự sáng tạo, khả năng sáng tạo", tick: false },
+  { en: "cub (n) /kʌb/", vn: "con thú nhỏ (hổ, gấu, sư tử, cáo... con)", tick: false },
+  { en: "date back to (phr v)", vn: "có từ thời, niên đại từ", tick: false },
+  { en: "deliberate (adj) /dɪˈlɪbərət/", vn: "cố ý, chủ tâm, có tính toán", tick: false },
+  { en: "den (n) /den/", vn: "hang ổ (của thú dữ)", tick: false },
+  { en: "dense (adj) /dens/", vn: "dày đặc, đông đúc, rậm rạp", tick: false },
+  { en: "density (n) /ˈdensəti/", vn: "mật độ, độ dày", tick: false },
+  { en: "deplete (v) /dɪˈpliːt/", vn: "làm cạn kiệt, sụt giảm", tick: false },
+  { en: "determine (v) /dɪˈtɜːrmɪn/", vn: "xác định, quyết định", tick: false },
+  { en: "dig (v) /dɪɡ/", vn: "đào, xới", tick: false },
+  { en: "disappear (v) /ˌdɪsəˈpɪr/", vn: "biến mất", tick: false },
+  { en: "disappearance (n) /ˌdɪsəˈpɪriəns/", vn: "sự biến mất", tick: false },
+  { en: "dislodge (v) /dɪsˈlɑːdʒ/", vn: "trục xuất, đánh bật ra khỏi vị trí", tick: false },
+  { en: "emerge (v) /ɪˈmɜːrdʒ/", vn: "xuất hiện, nổi lên", tick: false },
+  { en: "emotion (n) /ɪˈmoʊʃn/", vn: "cảm xúc", tick: false },
+  { en: "evidence (n) /ˈevɪdəns/", vn: "bằng chứng, chứng cứ", tick: false },
+  { en: "evident (adj) /ˈevɪdənt/", vn: "rõ ràng, hiển nhiên", tick: false },
+  { en: "experience (n/v) /ɪkˈspɪriəns/", vn: "trải nghiệm, kinh nghiệm / trải qua", tick: false },
+  { en: "explanation (n) /ˌekspləˈneɪʃn/", vn: "lời giải thích", tick: false },
+  { en: "extreme (adj/n) /ɪkˈstriːm/", vn: "cực đoan, khắc nghiệt / mức độ cực đoan", tick: false },
+  { en: "factor (n) /ˈfæktər/", vn: "yếu tố, nhân tố", tick: false },
+  { en: "far-reaching (adj) /ˌfɑːr ˈriːtʃɪŋ/", vn: "có tầm ảnh hưởng sâu rộng", tick: false },
+  { en: "fast (v/n/adj) /fæst/", vn: "nhịn ăn, ăn chay / sự nhịn ăn / nhanh", tick: false },
+  { en: "fat (n/adj) /fæt/", vn: "mỡ, chất béo / béo, mập", tick: false },
+  { en: "female (adj/n) /ˈfiːmeɪl/", vn: "thuộc giống mái, nữ / con mái, phụ nữ", tick: false },
+  { en: "field (n) /fiːld/", vn: "lĩnh vực, cánh đồng, thực địa", tick: false },
+  { en: "form (n/v) /fɔːrm/", vn: "hình thức, dạng / hình thành", tick: false },
+  { en: "frustration (n) /frʌˈstreɪʃn/", vn: "sự thất vọng, sự bực bội, sự cản trở", tick: false },
+  { en: "gene (n) /dʒiːn/", vn: "gen di truyền", tick: false },
+  { en: "generation (n) /ˌdʒenəˈreɪʃn/", vn: "thế hệ", tick: false },
+  { en: "genetic (adj) /dʒəˈnetɪk/", vn: "thuộc di truyền học", tick: false },
+  { en: "genome (n) /ˈdʒiːnoʊm/", vn: "bộ gen", tick: false },
+  { en: "hang - hung - hung (v) /hæŋ - hʌŋ - hʌŋ/", vn: "treo, móc", tick: false },
+  { en: "hibernate (v) /ˈhaɪbərneɪt/", vn: "ngủ đông", tick: false },
+  { en: "humanity (n) /hjuːˈmænəti/", vn: "nhân loại, loài người, lòng nhân đạo", tick: false },
+  { en: "hunt (v/n) /hʌnt/", vn: "săn bắn / cuộc săn", tick: false },
+  { en: "in the wild (phr)", vn: "trong môi trường tự nhiên, ngoài tự nhiên", tick: false },
+  { en: "increased risk of (phr)", vn: "gia tăng nguy cơ về cái gì", tick: false },
+  { en: "insufficient (adj) /ˌɪnsəˈfɪʃnt/", vn: "không đủ, thiếu hụt", tick: false },
+  { en: "intake (n) /ˈɪnteɪk/", vn: "lượng hấp thụ, lượng lấy vào (thức ăn, không khí)", tick: false },
+  { en: "involve in (phr v)", vn: "tham gia vào, liên quan tới", tick: false },
+  { en: "knock (v/n) /nɑːk/", vn: "gõ, đập / tiếng gõ", tick: false },
+  { en: "knock down (phr v)", vn: "đánh gục, xô ngã, hạ gục", tick: false },
+  { en: "lodge (v/n) /lɑːdʒ/", vn: "mắc kẹt, găm vào / nhà nhỏ, lều", tick: false },
+  { en: "loose (adj) /luːs/", vn: "lỏng lẻo, không chặt", tick: false },
+  { en: "lose (v) /luːz/", vn: "mất, thất lạc, thua", tick: false },
+  { en: "lost (adj) /lɔːst/", vn: "bị mất, lạc đường", tick: false },
+  { en: "majestic (adj) /məˈdʒestɪk/", vn: "tráng lệ, uy nghi, hùng vĩ", tick: false },
+  { en: "make use of (phr)", vn: "tận dụng, sử dụng", tick: false },
+  { en: "male (adj/n) /meɪl/", vn: "thuộc giống trống, nam / con đực, đàn ông", tick: false },
+  { en: "manipulate (v) /məˈnɪpjuleɪt/", vn: "thao túng, điều khiển, xử lý khéo léo", tick: false },
+  { en: "manipulation (n) /məˌnɪpjuˈleɪʃn/", vn: "sự thao túng, sự điều khiển", tick: false },
+  { en: "maternity leave (np) /məˈtɜːrnəti liːv/", vn: "kỳ nghỉ thai sản", tick: false },
+  { en: "means (n) /miːnz/", vn: "biện pháp, phương tiện, cách thức", tick: false },
+  { en: "mechanism (n) /ˈmekənɪzəm/", vn: "cơ chế, máy móc", tick: false },
+  { en: "medicine (n) /ˈmedsn/", vn: "y học, thuốc", tick: false },
+  { en: "miss out on (phr v)", vn: "bỏ lỡ cơ hội/quyền lợi", tick: false },
+  { en: "model (n/v) /ˈmɑːdl/", vn: "mô hình, kiểu mẫu / làm mô hình", tick: false },
+  { en: "movement (n) /ˈmuːvmənt/", vn: "sự chuyển động, phong trào", tick: false },
+  { en: "mutate (v) /ˈmjuːteɪt/", vn: "biến đổi gen, đột biến", tick: false },
+  { en: "mutation (n) /mjuːˈteɪʃn/", vn: "sự đột biến gen", tick: false },
+  { en: "mysterious (adj) /mɪˈstɪriəs/", vn: "bí ẩn, huyền bí", tick: false },
+  { en: "mystery (n) /ˈmɪstri/", vn: "điều bí ẩn, câu chuyện bí ẩn", tick: false },
+  { en: "nutrient (n) /ˈnuːtriənt/", vn: "chất dinh dưỡng", tick: false },
+  { en: "obese (adj) /oʊˈbiːs/", vn: "béo phì", tick: false },
+  { en: "obesity (n) /oʊˈbiːsəti/", vn: "bệnh béo phì", tick: false },
+  { en: "object (n/v) /ˈɑːbdʒekt/", vn: "vật thể, mục tiêu / phản đối (~ to sth)", tick: false },
+  { en: "observe (v) /əbˈzɜːrv/", vn: "quan sát, theo dõi, tuân thủ", tick: false },
+  { en: "obviously (adv) /ˈɑːbviəsli/", vn: "một cách rõ ràng, hiển nhiên", tick: false },
+  { en: "on the other hand (phr)", vn: "mặt khác, trái lại", tick: false },
+  { en: "paradox (n) /ˈpærədɑːks/", vn: "ngược đời, sự nghịch lý", tick: false },
+  { en: "perceive (v) /pərˈsiːv/", vn: "nhận thức, lĩnh hội, nhìn nhận", tick: false },
+  { en: "physiologist (n) /ˌfɪziˈɑːlədʒɪst/", vn: "nhà sinh lý học", tick: false },
+  { en: "physiology (n) /ˌfɪziˈɑːlədʒi/", vn: "sinh lý học", tick: false },
+  { en: "pile (n/v) /paɪl/", vn: "đống, chồng / xếp thành đống", tick: false },
+  { en: "platform (n) /ˈplætfɔːrm/", vn: "nền tảng, bục giảng, sân ga", tick: false },
+  { en: "play an important role in (phr)", vn: "đóng vai trò quan trọng trong", tick: false },
+  { en: "polar bear (np) /ˌpoʊlər ˈber/", vn: "gấu Bắc Cực", tick: false },
+  { en: "possess (v) /pəˈzes/", vn: "sở hữu, có", tick: false },
+  { en: "potential (adj/n) /pəˈtenʃl/", vn: "tiềm năng, tiềm tàng / tiềm năng", tick: false },
+  { en: "pregnancy (n) /ˈpreɡnənsi/", vn: "sự mang thai, thai kỳ", tick: false },
+  { en: "pregnant (adj) /ˈpreɡnənt/", vn: "mang thai, có bầu", tick: false },
+  { en: "previous (adj) /ˈpriːviəs/", vn: "trước đó, trước đây", tick: false },
+  { en: "primate (n) /ˈpraɪmeɪt/", vn: "linh trưởng", tick: false },
+  { en: "problem-solving (n/adj) /ˈprɑːbləm sɑːlvɪŋ/", vn: "sự giải quyết vấn đề / có tính giải quyết vấn đề", tick: false },
+  { en: "process (n/v) /ˈprɑːses/", vn: "quá trình, quy trình / xử lý", tick: false },
+  { en: "pull (v/n) /pʊl/", vn: "kéo / sức kéo", tick: false },
+  { en: "push (v/n) /pʊʃ/", vn: "đẩy / lực đẩy", tick: false },
+  { en: "reform (v/n) /rɪˈfɔːrm/", vn: "cải cách, cải thiện / sự cải cách", tick: false },
+  { en: "reformation (n) /ˌrefərˈmeɪʃn/", vn: "sự cải cách, sự sửa đổi", tick: false },
+  { en: "relative (n/adj) /ˈrelətɪv/", vn: "họ hàng / tương đối, có liên quan", tick: false },
+  { en: "remarkable (adj) /rɪˈmɑːrkəbl/", vn: "đáng chú ý, xuất sắc, khác thường", tick: false },
+  { en: "reserve (n/v) /rɪˈzɜːrv/", vn: "nguồn dự trữ, khu bảo tồn / đặt trước, dự trữ", tick: false },
+  { en: "resort to (phr v)", vn: "phải viện đến, dùng đến (như giải pháp cuối cùng)", tick: false },
+  { en: "result in (phr v)", vn: "dẫn đến, kết quả là", tick: false },
+  { en: "seemingly (adv) /ˈsiːmɪŋli/", vn: "có vẻ như, tưởng chừng như", tick: false },
+  { en: "shed light on (phr)", vn: "làm sáng tỏ, làm rõ điều gì", tick: false },
+  { en: "significant (adj) /sɪɡˈnɪfɪkənt/", vn: "quan trọng, đáng kể", tick: false },
+  { en: "skin (n) /skɪn/", vn: "da, vỏ cây/quả", tick: false },
+  { en: "sled (n/v) /sled/", vn: "xe trượt tuyết (do chó/hươu kéo) / đi xe trượt tuyết", tick: false },
+  { en: "spring (n/v) /sprɪŋ/", vn: "mùa xuân, lò xo, suối / nhảy vọt lên", tick: false },
+  { en: "starvation (n) /stɑːrˈveɪʃn/", vn: "sự chết đói, nạn đói", tick: false },
+  { en: "starve (v) /stɑːrv/", vn: "nhịn đói, chết đói", tick: false },
+  { en: "suffer from (phr v)", vn: "chịu đựng, đau khổ vì (bệnh tật, khó khăn)", tick: false },
+  { en: "sufficient (adj) /səˈfɪʃnt/", vn: "đầy đủ, thỏa đáng", tick: false },
+  { en: "take sth into consideration (phr)", vn: "cân nhắc, xem xét điều gì", tick: false },
+  { en: "tend to (phr v)", vn: "có xu hướng làm gì", tick: false },
+  { en: "threaten (v) /ˈθretn/", vn: "đe dọa, hăm dọa", tick: false },
+  { en: "tissue (n) /ˈtɪʃuː/", vn: "mô (sinh học), khăn giấy", tick: false },
+  { en: "tough (adj) /tʌf/", vn: "chắc, dai, khắc nghiệt, cứng rắn", tick: false },
+  { en: "undergo (v) /ˌʌndərˈɡoʊ/", vn: "trải qua, chịu đựng", tick: false },
+  { en: "unique (adj) /juˈniːk/", vn: "độc nhất, đặc biệt", tick: false },
+  { en: "unusual (adj) /ʌnˈjuːʒuəl/", vn: "bất thường, lạ kỳ", tick: false },
+  { en: "violent (adj) /ˈvaɪələnt/", vn: "hung dữ, bạo lực, dữ dội", tick: false },
+  { en: "weak (adj) /wiːk/", vn: "yếu ớt, kém", tick: false },
+  { en: "witness (v/n) /ˈwɪtnəs/", vn: "chứng kiến / nhân chứng", tick: false }
+  ],
+
+6: [
+  { en: "abandon (v) /əˈbændən/", vn: "từ bỏ, bỏ rơi, bỏ hoang", tick: false },
+  { en: "adversary (n) /ˈædvərseri/", vn: "đối thủ, kẻ thù", tick: false },
+  { en: "adverse (adj) /ˈædvɜːrs/", vn: "bất lợi, hại, ngược lại", tick: false },
+  { en: "agencies (n) /ˈeɪdʒənsiz/", vn: "các cơ quan, đại lý, tổ chức", tick: false },
+  { en: "aggregate (adj/n/v) /ˈæɡrɪɡət/", vn: "tổng số, gộp lại / tập hợp", tick: false },
+  { en: "ample (adj) /ˈæmpl/", vn: "dồi dào, phong phú, rộng rãi", tick: false },
+  { en: "boost (v/n) /buːst/", vn: "thúc đẩy, tăng cường / sự đẩy mạnh", tick: false },
+  { en: "corruption (n) /kəˈrʌpʃn/", vn: "sự tham nhũng, sự đồi trụy", tick: false },
+  { en: "cultivation (n) /ˌkʌltɪˈveɪʃn/", vn: "sự trồng trọt, canh tác", tick: false },
+  { en: "fertilization (n) /ˌfɜːrtələˈzeɪʃn/", vn: "sự thụ phấn, sự bón phân", tick: false },
+  { en: "fertilize (v) /ˈfɜːrtəlaɪz/", vn: "bón phân, làm cho màu mỡ, thụ tinh", tick: false },
+  { en: "fertilizer (n) /ˈfɜːrtəlaɪzər/", vn: "phân bón", tick: false },
+  { en: "in place of (phr)", vn: "thay vì, thay cho", tick: false },
+  { en: "incompetence (n) /ɪnˈkɑːmpətəns/", vn: "sự yếu kém, bất lực, thiếu năng lực", tick: false },
+  { en: "infrastructure (n) /ˈɪnfrəstrʌktʃər/", vn: "cơ sở hạ tầng", tick: false },
+  { en: "institution (n) /ˌɪnstɪˈtuːʃn/", vn: "tổ chức, cơ quan, thể chế", tick: false },
+  { en: "intensify (v) /ɪnˈtensɪfaɪ/", vn: "làm gia tăng, tăng cường, gia tăng cường độ", tick: false },
+  { en: "irrigation (n) /ˌɪrɪˈɡeɪʃn/", vn: "sự tưới tiêu", tick: false },
+  { en: "obtain (v) /əbˈteɪn/", vn: "đạt được, giành được", tick: false },
+  { en: "photosynthesis (n) /ˌfoʊtoʊˈsɪnθəsɪs/", vn: "quang hợp", tick: false },
+  { en: "political (adj) /pəˈlɪtɪkl/", vn: "thuộc về chính trị", tick: false },
+  { en: "precipitation (n) /prɪˌsɪpɪˈteɪʃn/", vn: "lượng mưa, sự sa lắng", tick: false },
+  { en: "production (n) /prəˈdʌkʃn/", vn: "sự sản xuất, sản lượng", tick: false },
+  { en: "productivity (n) /ˌproʊdʌkˈtɪvəti/", vn: "năng suất, hiệu suất làm việc", tick: false },
+  { en: "rainfall (n) /ˈreɪnfɔːl/", vn: "lượng mưa", tick: false },
+  { en: "specialist (n) /ˈspeʃəlɪst/", vn: "chuyên gia, bác sĩ chuyên khoa", tick: false },
+  { en: "strain (n/v) /streɪn/", vn: "giống loài, sự căng thẳng / làm căng thẳng, gây áp lực", tick: false },
+  { en: "sustainable (adj) /səˈsteɪnəbl/", vn: "bền vững", tick: false },
+  { en: "technique (n) /tekˈniːk/", vn: "kỹ thuật, phương pháp", tick: false },
+  { en: "anticipate (v) /ænˈtɪsɪpeɪt/", vn: "dự đoán, lường trước", tick: false },
+  { en: "catastrophe (n) /kəˈtæstrəfi/", vn: "thảm họa, tai họa lớn", tick: false },
+  { en: "catastrophic (adj) /ˌkætəˈstrɑːfɪk/", vn: "thảm khốc, mang tính thảm họa", tick: false },
+  { en: "collide (v) /kəˈlaɪd/", vn: "va chạm, đụng nhau", tick: false },
+  { en: "crash (v/n) /kræʃ/", vn: "tâm sầm vào, va chạm mạnh / tai nạn, tiếng nổ lớn", tick: false },
+  { en: "despite this (phr)", vn: "mặc dù vậy, dù cho điều này", tick: false },
+  { en: "devastate (v) /ˈdevəsteɪt/", vn: "tàn phá, hủy hoại hoàn toàn", tick: false },
+  { en: "devastation (n) /ˌdevəˈsteɪʃn/", vn: "sự tàn phá, sự phá hủy", tick: false },
+  { en: "disturb (v) /dɪˈstɜːrb/", vn: "làm phiền, quấy rối, xáo trộn", tick: false },
+  { en: "disturbance (n) /dɪˈstɜːrbəns/", vn: "sự xáo trộn, sự quấy rầy, cuộc bạo động", tick: false },
+  { en: "erupt (v) /ɪˈrʌpt/", vn: "phun trào (núi lửa), bùng phát", tick: false },
+  { en: "eruption (n) /ɪˈrʌpʃn/", vn: "sự phun trào, sự bùng phát", tick: false },
+  { en: "famine (n) /ˈfæmɪn/", vn: "nạn đói", tick: false },
+  { en: "famish (v) /ˈfæmɪʃ/", vn: "chết đói, làm cho nhịn đói", tick: false },
+  { en: "foresee (v) /fɔːrˈsiː/", vn: "dự đoán trước, nhìn thấy trước", tick: false },
+  { en: "friction (n) /ˈfrɪkʃn/", vn: "lực ma sát, sự xung đột", tick: false },
+  { en: "impact (n/v) /ˈɪmpækt/", vn: "tác động, sự va chạm / tác động đến", tick: false },
+  { en: "impulsive (adj) /ɪmˈpʌlsɪv/", vn: "bốc đồng, hấp tấp, ngẫu hứng", tick: false },
+  { en: "landslide (n) /ˈlændslaɪd/", vn: "sạt lở đất", tick: false },
+  { en: "life-threatening (adj) /ˈlaɪf θretnɪŋ/", vn: "đe dọa đến tính mạng", tick: false },
+  { en: "meteorite (n) /ˈmiːtiəraɪt/", vn: "thiên thạch (đã rơi xuống đất)", tick: false },
+  { en: "meteorology (n) /ˌmiːtiəˈrɑːlədʒi/", vn: "khí tượng học", tick: false },
+  { en: "minimize (v) /ˈmɪnɪmaɪz/", vn: "giảm thiểu đến mức tối đa", tick: false },
+  { en: "perseverance (n) /ˌpɜːrsəˈvɪrəns/", vn: "sự kiên trì, tính nhẫn nại", tick: false },
+  { en: "persevere (v) /ˌpɜːrsəˈvɪr/", vn: "kiên trì, bền bỉ (~ with/in sth)", tick: false },
+  { en: "plunge (v/n) /plʌndʒ/", vn: "lao xuống, sụt giảm mạnh / sự lao xuống", tick: false },
+  { en: "shore (n) /ʃɔːr/", vn: "bờ biển, bờ hồ", tick: false },
+  { en: "tremendous (adj) /trəˈmendəs/", vn: "to lớn, ghê gớm, khủng khiếp", tick: false },
+  { en: "tsunami (n) /tsuːˈnɑːmi/", vn: "sóng thần", tick: false },
+  { en: "turbulence (n) /ˈtɜːrbjələns/", vn: "sự nhiễu loạn (không khí), sự hỗn loạn", tick: false },
+  { en: "undermine (v) /ˌʌndərˈmaɪn/", vn: "hủy hoại, xói mòn, làm suy yếu", tick: false },
+  { en: "unleash (v) /ʌnˈliːʃ/", vn: "bùng nổ, bộc phát, buông thả", tick: false }
+
+  ],
+
+7: [
+  { en: "charity (n) /ˈtʃærəti/", vn: "tổ chức từ thiện, lòng nhân ái", tick: false },
+  { en: "congestion (n) /kənˈdʒestʃən/", vn: "sự tắc nghẽn (giao thông), sự sung huyết", tick: false },
+  { en: "disposal (n) /dɪˈspoʊzl/", vn: "sự vứt bỏ, sự xử lý (rác thải)", tick: false },
+  { en: "dispose of (phr v)", vn: "vứt bỏ, tống khứ, xử lý", tick: false },
+  { en: "mining (n) /ˈmaɪnɪŋ/", vn: "ngành khai khoáng, việc đào mỏ", tick: false },
+  { en: "weapon (n) /ˈwepən/", vn: "vũ khí", tick: false },
+  { en: "absorb (v) /əbˈzɔːrb/", vn: "hấp thụ, thẩm thấu, thu hút", tick: false },
+  { en: "aluminium (n) /ˌæljəˈmɪniəm/", vn: "nhôm (Anh - Anh)", tick: false },
+  { en: "aluminum (n) /əˈluːmɪnəm/", vn: "nhôm (Anh - Mỹ)", tick: false },
+  { en: "angle (n) /ˈæŋɡl/", vn: "góc, góc nhìn", tick: false },
+  { en: "appliance (n) /əˈplaɪəns/", vn: "thiết bị, dụng cụ gia dụng", tick: false },
+  { en: "circulate (v) /ˈsɜːrkjəleɪt/", vn: "lưu thông, tuần hoàn, lan truyền", tick: false },
+  { en: "copper (n) /ˈkɑːpər/", vn: "đồng (kim loại)", tick: false },
+  { en: "duct (n) /dʌkt/", vn: "ống dẫn (khí, chất lỏng)", tick: false },
+  { en: "flat (adj/n) /flæt/", vn: "bằng phẳng / căn hộ", tick: false },
+  { en: "inhibit (v) /ɪnˈhɪbɪt/", vn: "ức chế, cản trở, ngăn chặn", tick: false },
+  { en: "insulation (n) /ˌɪnsəˈleɪʃn/", vn: "sự cách nhiệt, vật liệu cách nhiệt/cách điện", tick: false },
+  { en: "panel (n) /ˈpænl/", vn: "tấm, bảng (điều khiển/năng lượng mặt trời)", tick: false },
+  { en: "plate (n) /pleɪt/", vn: "tấm kim loại, cái đĩa, mảng kiến tạo", tick: false },
+  { en: "reflection (n) /rɪˈflekʃn/", vn: "sự phản chiếu, sự phản ánh", tick: false },
+  { en: "scatter (v) /ˈskætər/", vn: "phân tán, rải rác, gieo rắc", tick: false },
+  { en: "sink (v/n) /sɪŋk/", vn: "chìm, sụt xuống / bồn rửa", tick: false },
+  { en: "trap (v/n) /træp/", vn: "giữ lại, bẫy / cái bẫy", tick: false },
+  { en: "tub (n) /tʌb/", vn: "bồn tắm, chậu lớn", tick: false },
+  { en: "guardian (n) /ˈɡɑːrdiən/", vn: "người giám hộ, người bảo vệ", tick: false },
+  { en: "overdue (adj) /ˌoʊvərˈduː/", vn: "quá hạn, chậm trễ", tick: false },
+  { en: "privilege (n) /ˈprɪvəlɪdʒ/", vn: "đặc quyền, đặc ân", tick: false },
+  { en: "register (v/n) /ˈredʒɪstər/", vn: "đăng ký, ghi sổ / sổ sách", tick: false },
+  { en: "registration (n) /ˌredʒɪˈstreɪʃn/", vn: "sự đăng ký, thủ tục đăng ký", tick: false },
+  { en: "aesthetic (adj) /esˈθetɪk/", vn: "thuộc về thẩm mỹ", tick: false },
+  { en: "antibacterial (adj) /ˌæntibaɪkˈtɪriəl/", vn: "kháng khuẩn", tick: false },
+  { en: "bog (n) /bɑːɡ/", vn: "đầm lầy, bãi than bùn", tick: false },
+  { en: "calcareous (adj) /kælˈkeriəs/", vn: "chứa vôi, thuộc đá vôi", tick: false },
+  { en: "capsule (n) /ˈkæpsuːl/", vn: "bao xơ, viên nang, bao hạt bào tử", tick: false },
+  { en: "carpet (n/v) /ˈkɑːrpɪt/", vn: "thảm / phủ một lớp như thảm", tick: false },
+  { en: "cliff (n) /klɪf/", vn: "vách đá đứng", tick: false },
+  { en: "clump (n) /klʌmp/", vn: "bụi cây, khóm, chùm", tick: false },
+  { en: "component (n) /kəmˈpoʊnənt/", vn: "thành phần, bộ phận hợp thành", tick: false },
+  { en: "damp (adj) /dæmp/", vn: "ẩm ướt, ẩm thấp", tick: false },
+  { en: "decay (v/n) /dɪˈkeɪ/", vn: "thối rữa, phân hủy, mục nát", tick: false },
+  { en: "deliberately (adv) /dɪˈlɪbərətli/", vn: "một cách cố ý, chủ tâm", tick: false },
+  { en: "dense (adj) /dens/", vn: "dày đặc, rậm rạp", tick: false },
+  { en: "expose (v) /ɪkˈspoʊz/", vn: "phơi bày, tiếp xúc, vạch trần", tick: false },
+  { en: "horticultural (adj) /ˌhɔːrtɪˈkʌltʃərəl/", vn: "thuộc về làm vườn, trồng trọt cây cảnh", tick: false },
+  { en: "intact (adj) /ɪnˈtækt/", vn: "nguyên vẹn, không bị hư hại", tick: false },
+  { en: "irritate (v) /ˈɪrɪteɪt/", vn: "làm kích ứng (da), làm chọc giận", tick: false },
+  { en: "lawn (n) /lɔːn/", vn: "bãi cỏ", tick: false },
+  { en: "liquid (n/adj) /ˈlɪkwɪd/", vn: "chất lỏng / lỏng", tick: false },
+  { en: "log (n/v) /lɔːɡ/", vn: "khúc gỗ tròn / ghi chép nhật ký", tick: false },
+  { en: "malt (n) /mɔːlt/", vn: "mạch nha", tick: false },
+  { en: "mineral (n/adj) /ˈmɪnərəl/", vn: "khoáng chất, khoáng sản", tick: false },
+  { en: "moss (n) /mɔːs/", vn: "rêu", tick: false },
+  { en: "parasitic (adj) /ˌpærəˈsɪtɪk/", vn: "ký sinh", tick: false },
+  { en: "peat (n) /piːt/", vn: "than bùn", tick: false },
+  { en: "rock (n) /rɑːk/", vn: "đá, hòn đá", tick: false },
+  { en: "seep (v) /siːp/", vn: "rấm rỉ, thấm qua", tick: false },
+  { en: "shade (n) /ʃeɪd/", vn: "bóng râm", tick: false },
+  { en: "shady (adj) /ˈʃeɪdi/", vn: "có bóng râm, mờ ám", tick: false },
+  { en: "spore (n) /spɔːr/", vn: "bào tử (thực vật/nấm)", tick: false },
+  { en: "spray (v/n) /spreɪ/", vn: "phun, xịt / bình xịt, dòng nước phun", tick: false },
+  { en: "stalk (n/v) /stɔːk/", vn: "thân cây, cuống / lén theo dõi", tick: false },
+  { en: "stream (n/v) /striːm/", vn: "dòng suối, dòng chảy / chảy", tick: false },
+  { en: "stump (n) /stʌm/ ", vn: "gốc cây (sau khi chặt)", tick: false },
+  { en: "trunk (n) /trʌŋk/", vn: "thân cây to, vòi voi, cốp xe", tick: false },
+  { en: "weed (n/v) /wiːd/", vn: "cỏ dại / nhổ cỏ dại", tick: false },
+  { en: "wound (n/v) /wuːnd/", vn: "vết thương / làm ai bị thương", tick: false },
+  { en: "corps (n) /kɔːr/", vn: "quân đoàn, đội ngũ chuyên môn", tick: false },
+  { en: "doctorate (n) /ˈdɑːktərət/", vn: "học vị tiến sĩ", tick: false },
+  { en: "equivalent (adj/n) /ɪˈkwɪvələnt/", vn: "tương đương / vật tương đương", tick: false },
+  { en: "mission (n) /ˈmɪʃn/", vn: "nhiệm vụ, sứ mệnh", tick: false },
+  { en: "tough (adj) /tʌf/", vn: "chắc chắn, dai, gian khổ, cứng rắn", tick: false },
+  { en: "vary (v) /ˈveri/", vn: "thay đổi, biến đổi, khác nhau", tick: false },
+  { en: "element (n) /ˈelɪmənt/", vn: "yếu tố, nguyên tố", tick: false },
+  { en: "exposure (n) /ɪkˈspoʊʒər/", vn: "sự phơi nhiễm, sự tiếp xúc, sự vạch trần", tick: false },
+  { en: "extreme (adj/n) /ɪkˈstriːm/", vn: "khắc nghiệt, vô cùng / mức độ cực đoan", tick: false },
+  { en: "fatal (adj) /ˈfeɪtl/", vn: "gây chết người, chí mạng", tick: false },
+  { en: "grant (v/n) /ɡrænt/", vn: "cấp, ban cho / khoản trợ cấp, tiền tài trợ", tick: false },
+  { en: "mild (adj) /maɪld/", vn: "ô hòa, nhẹ nhàng, không gay gắt", tick: false },
+  { en: "polar (adj) /ˈpoʊlər/", vn: "thuộc cực (Bắc Cực/Nam Cực)", tick: false },
+  { en: "pole (n) /poʊl/", vn: "điểm cực (Địa cực), cái cọc/cột", tick: false },
+  { en: "prime (adj/n) /praɪm/", vn: "hàng đầu, chủ yếu / thời kỳ hoàng kim", tick: false },
+  { en: "priority (n) /praɪˈɔːrəti/", vn: "sự ưu tiên, quyền ưu tiên", tick: false },
+  { en: "rationing (n) /ˈræʃənɪŋ/", vn: "sự phân phối theo hạn mức (thời chiến/khủng hoảng)", tick: false },
+  { en: "shelter (n/v) /ˈʃeltər/", vn: "nơi trú ẩn / che chở, trú ẩn", tick: false },
+  { en: "starvation (n) /stɑːrˈveɪʃn/", vn: "sự chết đói, nạn đói", tick: false }
+
+  ],
+
+8: [
+  { en: "tap (v/n) /tæp/", vn: "vỗ nhẹ, gõ nhẹ / vòi nước, sự vỗ nhẹ", tick: false },
+  { en: "aisle (n) /aɪl/", vn: "lối đi giữa các hàng ghế/kệ hàng", tick: false },
+  { en: "graveyard (n) /ˈɡreɪvjɑːrd/", vn: "nghĩa trang, bãi tha ma", tick: false },
+  { en: "impulse (n) /ˈɪmpʌls/", vn: "sự bốc đồng, sự thôi thúc", tick: false },
+  { en: "manufacture (v/n) /ˌmænjuˈfæktʃər/", vn: "sản xuất, chế tạo / sự sản xuất", tick: false },
+  { en: "manufacturer (n) /ˌmænjuˈfæktʃərər/", vn: "nhà sản xuất, hãng chế tạo", tick: false },
+  { en: "packed (adj) /pækt/", vn: "đông đúc, nén chặt, đóng gói đầy", tick: false },
+  { en: "retailer (n) /ˈriːteɪlər/", vn: "nhà bán lẻ", tick: false },
+  { en: "shelve (v) /ʃelv/", vn: "đặt lên kệ, xếp xó, tạm hoãn (dự án)", tick: false },
+  { en: "spot (n/v) /spɑːt/", vn: "địa điểm, đốm / phát hiện, nhận ra", tick: false },
+  { en: "stare at (phr v) /ster æt/", vn: "nhìn chằm chằm vào", tick: false },
+  { en: "switch off (phr v)", vn: "tắt (thiết bị), ngừng chú ý", tick: false },
+  { en: "trolley (n) /ˈtrɑːli/", vn: "xe đẩy siêu thị, xe đẩy hành lý", tick: false },
+  { en: "garment (n) /ˈɡɑːrmənt/", vn: "quần áo, trang phục", tick: false },
+  { en: "plantation (n) /plænˈteɪʃn/", vn: "đồn điền, trang trại trồng cây công nghiệp", tick: false },
+  { en: "criterion (n) /kraɪˈtɪriən/", vn: "tiêu chí (số ít)", tick: false },
+  { en: "criteria (n) /kraɪˈtɪriə/", vn: "các tiêu chí (số nhiều)", tick: false },
+  { en: "essayist (n) /ˈeseɪɪst/", vn: "nhà văn viết luận, người viết tiểu luận", tick: false },
+  { en: "intervention (n) /ˌɪntərˈvenʃn/", vn: "sự can thiệp", tick: false },
+  { en: "state (n/v) /steɪt/", vn: "trạng thái, nhà nước, tiểu bang / phát biểu", tick: false },
+  { en: "senior (adj/n) /ˈsiːniər/", vn: "cao cấp, lâu năm / người lớn tuổi, nhân viên cấp cao", tick: false },
+  { en: "institute (n/v) /ˈɪnstɪtuːt/", vn: "học viện, viện nghiên cứu / thành lập, bắt đầu", tick: false },
+  { en: "procurement (n) /prəˈkjʊrmənt/", vn: "sự thu mua, sự cung ứng vật tư", tick: false },
+  { en: "alleviate (v) /əˈliːvieɪt/", vn: "làm giảm bớt, xoa dịu (cơn đau, khó khăn)", tick: false },
+  { en: "supply (n/v) /səˈplaɪ/", vn: "nguồn cung, vật tư / cung cấp", tick: false },
+  { en: "welfare (n) /ˈwelfer/", vn: "phúc lợi, sự bình an, thịnh vượng", tick: false },
+  { en: "vulnerability (n) /ˌvʌlnərəˈbɪləti/", vn: "tính dễ bị tổn thương, điểm yếu", tick: false },
+  { en: "respond (v) /rɪˈspɑːnd/", vn: "phản hồi, đáp lại", tick: false },
+  { en: "subsidy (n) /ˈsʌbsədi/", vn: "tiền trợ cấp, tiền bao cấp", tick: false },
+  { en: "executive (n/adj) /ɪɡˈzekjətɪv/", vn: "giám đốc điều hành, người quản lý / thuộc điều hành", tick: false },
+  { en: "compensate (v) /ˈkɑːmpenseɪt/", vn: "đền bù, bồi thường, bù đắp (~ for sth)", tick: false },
+  { en: "stranglehold (n) /ˈstræŋɡlhoʊld/", vn: "sự thắt chặt, sự kìm kẹp, quyền kiểm soát tuyệt đối", tick: false },
+  { en: "landowner (n) /ˈlændoʊnər/", vn: "chủ đất, địa chủ", tick: false },
+  { en: "cancer-prone (adj) /ˈkænsər proʊn/", vn: "dễ bị ung thư, có nguy cơ mắc ung thư cao", tick: false },
+  { en: "trait (n) /treɪt/", vn: "đặc điểm, nét tính cách", tick: false },
+  { en: "unaggressive (adj) /ˌʌnəˈɡresɪv/", vn: "không hung hăng, ôn hòa", tick: false },
+  { en: "outwardly (adv) /ˈaʊtwərdli/", vn: "bên ngoài, về mặt bề ngoài", tick: false },
+  { en: "hide (v/n) /haɪd/", vn: "che giấu, ẩn nấp / da động vật", tick: false },
+  { en: "likelihood (n) /ˈlaɪklihʊd/", vn: "khả năng xảy ra, sự có thể", tick: false },
+  { en: "proof (n) /pruːf/", vn: "bằng chứng, bằng chứng chứng minh", tick: false },
+  { en: "interpret (v) /ɪnˈtɜːrprət/", vn: "giải thích, hiểu, phiên dịch", tick: false },
+  { en: "federation (n) /ˌfedəˈreɪʃn/", vn: "liên đoàn, liên bang", tick: false },
+  { en: "external (adj) /ɪkˈstɜːrnl/", vn: "bên ngoài, đối ngoại", tick: false },
+  { en: "depletion (n) /dɪˈpliːʃn/", vn: "sự cạn kiệt, sự sụt giảm", tick: false },
+  { en: "surpass (v) /sərˈpæs/", vn: "vượt qua, vượt trội hơn", tick: false },
+  { en: "aggressively (adv) /əˈɡresɪvli/", vn: "một cách hung hăng, quyết liệt", tick: false },
+  { en: "emphasis (n) /ˈemfəsɪs/", vn: "sự nhấn mạnh, tầm quan trọng", tick: false },
+  { en: "democratic (adj) /ˌdeməˈkrætɪk/", vn: "dân chủ", tick: false },
+  { en: "blessed (adj) /ˈblesɪd/", vn: "may mắn, hạnh phúc, được ban phúc", tick: false },
+  { en: "profound (adj) /prəˈfaʊnd/", vn: "sâu sắc, uyên thâm, tác động lớn", tick: false },
+  { en: "gear (n/v) /ɡɪr/", vn: "bánh răng, thiết bị, đồ dùng / điều chỉnh thích ứng", tick: false },
+  { en: "predominate (v) /prɪˈdɑːmɪneɪt/", vn: "chiếm ưu thế, áp đảo", tick: false },
+  { en: "scent (n/v) /sent/", vn: "mùi hương, hương thơm / đánh hơi", tick: false },
+  { en: "herbivore (n) /ˈhɜːrbɪvɔːr/", vn: "động vật ăn cỏ", tick: false },
+  { en: "volcano (n) /vɑːlˈkeɪnoʊ/", vn: "núi lửa", tick: false },
+  { en: "melt (v) /melt/", vn: "tan chảy, tan ra", tick: false },
+  { en: "sand (n) /sænd/", vn: "cát", tick: false },
+  { en: "spear (n/v) /spɪr/", vn: "cái giáo, cái mác / đâm bằng giáo", tick: false },
+  { en: "coat (n/v) /koʊt/", vn: "áo khoác, lớp phủ / phủ lên", tick: false },
+  { en: "bead (n) /biːd/", vn: "hạt chuỗi, giọt (nước/mồ hôi)", tick: false },
+  { en: "hollow (adj/n) /ˈhɑːloʊ/", vn: "rỗng, rỗng ruột / hố rỗng", tick: false },
+  { en: "core (n) /kɔːr/", vn: "nòng n cốt, phần lõi, trung tâm", tick: false },
+  { en: "impurity (n) /ɪmˈpjʊrəti/", vn: "tạp chất, sự không tinh khiết", tick: false },
+  { en: "guard (v/n) /ɡɑːrd/", vn: "bảo vệ, canh giữ / người bảo vệ", tick: false },
+  { en: "refractive (adj) /rɪˈfræktɪv/", vn: "có tính khúc xạ (ánh sáng)", tick: false },
+  { en: "repeal (v/n) /rɪˈpiːl/", vn: "bãi bỏ, hủy bỏ (đạo luật) / sự bãi bỏ", tick: false },
+  { en: "excise (n/v) /ˈeksaɪz/", vn: "thuế tiêu thụ đặc biệt / cắt bỏ", tick: false },
+  { en: "fiercely (adv) /ˈfɪrsli/", vn: "một cách dữ dội, mãnh liệt", tick: false },
+  { en: "quarry (n/v) /ˈkwɔːri/", vn: "mỏ đá / khai thác đá", tick: false },
+  { en: "ferocious (adj) /fəˈroʊʃəs/", vn: "hung dữ, dã dãn, dữ dội", tick: false },
+  { en: "shiny (adj) /ˈʃaɪni/", vn: "sáng bóng, bóng đòn", tick: false },
+  { en: "smooth (adj/v) /smuːð/", vn: "nhẵn, mịn, trôi chảy / làm mịn", tick: false },
+  { en: "smear (v/n) /smɪr/", vn: "bôi bẩn, trét, làm nhòe / vết bẩn", tick: false },
+  { en: "handy (adj) /ˈhændi/", vn: "tiện lợi, khéo tay, ngay gần tay", tick: false },
+  { en: "intrigue (v/n) /ɪnˈtriːɡ/", vn: "gây tò mò, hấp dẫn / mưu đồ", tick: false },
+  { en: "substance (n) /ˈsʌbstəns/", vn: "chất, chất liệu, bản chất nội dung", tick: false },
+  { en: "stiff (adj) /stɪf/", vn: "cứng, cứng đờ, gay gắt", tick: false },
+  { en: "infancy (n) /ˈɪnfənsi/", vn: "thời thơ ấu, giai đoạn sơ khai/mới bắt đầu", tick: false },
+  { en: "graphite (n) /ˈɡræfaɪt/", vn: "than chì", tick: false },
+  { en: "navy (n) /ˈneɪvi/", vn: "hải quân, màu xanh hải quân", tick: false },
+  { en: "weaponry (n) /ˈwepənri/", vn: "vũ khí, các loại vũ khí", tick: false },
+  { en: "force (n/v) /fɔːrs/", vn: "lực lượng, sức mạnh / bắt buộc", tick: false },
+  { en: "metal (n) /ˈmetl/", vn: "kim loại", tick: false },
+  { en: "foundry (n) /ˈfaʊndri/", vn: "xưởng đúc (kim loại)", tick: false },
+  { en: "deterrent (n/adj) /dɪˈtɜːrənt/", vn: "chất/biện pháp răn đe / có tính răn đe", tick: false },
+  { en: "firmly (adv) /ˈfɜːrmli/", vn: "vững chắc, kiên quyết", tick: false },
+  { en: "apparatus (n) /ˌæpəˈrætəs/", vn: "thiết bị, bộ máy (tổ chức/sinh học)", tick: false },
+  { en: "kiln (n) /kɪln/", vn: "lò nung (gạch, gốm, thủy tinh)", tick: false }
+],
+
+9: [
+  { en: "seam (n) /siːm/", vn: "vỉa (than/khoáng sản), đường may, đường nối", tick: false },
+  { en: "thrive (v) /θraɪv/", vn: "phát triển mạnh mẽ, thịnh vượng", tick: false },
+  { en: "resilient (adj) /rɪˈzɪliənt/", vn: "kiên cường, có khả năng phục hồi nhanh", tick: false },
+  { en: "gravity (n) /ˈɡrævəti/", vn: "trọng lực, mức độ nghiêm trọng", tick: false },
+  { en: "reef (n) /riːf/", vn: "rạn (đá/san hô)", tick: false },
+  { en: "coral (n) /ˈkɔːrəl/", vn: "san hô", tick: false },
+  { en: "livelihood (n) /ˈlaɪvlihʊd/", vn: "kế sinh nhai, sinh kế", tick: false },
+  { en: "adjacent to sth (phr)", vn: "kế bên, liền kề với cái gì", tick: false },
+  { en: "revolve (v) /rɪˈvɑːlv/", vn: "xoay quanh, quay tròn", tick: false },
+  { en: "extraction (n) /ɪkˈstrækʃn/", vn: "sự khai thác, sự rút/nhổ ra", tick: false },
+  { en: "shell (n/v) /ʃel/", vn: "vỏ (sò/trứng/ốc), mai / bóc vỏ, nã pháo", tick: false },
+  { en: "flat (adj/n) /flæt/", vn: "bằng phẳng, nông / căn hộ, vùng đất bằng", tick: false },
+  { en: "lagoon (n) /ləˈɡuːn/", vn: "đầm phá (vùng nước nông gần biển)", tick: false },
+  { en: "engage in (phr v)", vn: "tham gia vào, dấn thân vào", tick: false },
+  { en: "domain (n) /doʊˈmeɪn/", vn: "lĩnh vực, lãnh địa, phạm vi", tick: false },
+  { en: "fishery (n) /ˈfɪʃəri/", vn: "ngư trường, ngành đánh bắt cá", tick: false },
+  { en: "loop (n/v) /luːp/", vn: "vòng lặp, nút thắt / thắt vòng", tick: false },
+  { en: "bait (n/v) /beɪt/", vn: "mồi câu / mắc mồi", tick: false },
+  { en: "asset (n) /ˈæset/", vn: "tài sản, lợi thế, vốn quý", tick: false },
+  { en: "clam (n) /klæm/", vn: "con nghêu, con ngao", tick: false },
+  { en: "coincide (v) /ˌkoʊɪnˈsaɪd/", vn: "trùng hợp, xảy ra đồng thời (~ with sth)", tick: false },
+  { en: "sporadic (adj) /spəˈrædɪk/", vn: "thỉnh thoảng, rải rác, không đều", tick: false },
+  { en: "guarantee (v/n) /ˌɡærənˈtiː/", vn: "bảo đảm, cam đoan / sự bảo hành", tick: false },
+  { en: "encompass (v) /ɪnˈkʌmpəs/", vn: "bao gồm, bao phủ toàn bộ", tick: false },
+  { en: "anthropologist (n) /ˌænθrəˈpɑːlədʒɪst/", vn: "nhà nhân học", tick: false },
+  { en: "prestige (n) /preˈstiːʒ/", vn: "uy tín, thanh thế, địa vị", tick: false },
+  { en: "clan (n) /klæn/", vn: "thị tộc, gia tộc", tick: false },
+  { en: "tribe (n) /traɪb/", vn: "bộ lạc", tick: false },
+  { en: "scale (n/v) /skeɪl/", vn: "quy mô, tỉ lệ, cái cân / leo lên, gọt vảy", tick: false },
+  { en: "exploit (v) /ɪkˈsplɔɪt/", vn: "khai thác, bóc hột, tận dụng", tick: false },
+  { en: "kinsfolk (n) /ˈkɪnsfoʊk/", vn: "bà con, họ hàng", tick: false },
+  { en: "descent (n) /dɪˈsent/", vn: "nguồn gốc, dòng dõi, sự đi xuống", tick: false },
+  { en: "disparity (n) /dɪˈspærəti/", vn: "sự chênh lệch, sự khác biệt lớn", tick: false },
+  { en: "butchery (n) /ˈbʊtʃəri/", vn: "sự mổ thịt, việc sát sinh, sự tàn sát", tick: false },
+  { en: "mammal (n) /ˈmæml/", vn: "động vật có vú", tick: false },
+  { en: "temporary (adj) /ˈtempəreri/", vn: "tạm thời, nhất thời", tick: false },
+  { en: "livestock (n) /ˈlaɪvstɑːk/", vn: "gia súc (vật nuôi nông trại)", tick: false },
+  { en: "integrate (v) /ˈɪntɪɡreɪt/", vn: "tích hợp, hòa nhập (~ into sth)", tick: false },
+  { en: "kinship (n) /ˈkɪnʃɪp/", vn: "quan hệ họ hàng, sự thân thuộc", tick: false },
+  { en: "settlement (n) /ˈsetlmənt/", vn: "sự định cư, khu định cư, sự thỏa thuận", tick: false },
+  { en: "isolate (v) /ˈaɪsəleɪt/", vn: "cô lập, cách ly", tick: false },
+  { en: "lineage (n) /ˈlɪniɪdʒ/", vn: "dòng dõi, huyết thống", tick: false },
+  { en: "surplus (n/adj) /ˈsɜːrpləs/", vn: "số dư, thặng dư / dư thừa", tick: false },
+  { en: "explicit (adj) /ɪkˈsplɪsɪt/", vn: "rõ ràng, dứt khoát, minh bạch", tick: false },
+  { en: "revenue (n) /ˈrevənuː/", vn: "doanh thu, ngân sách", tick: false },
+  { en: "bureaucratic (adj) /ˌbjʊrəˈkrætɪk/", vn: "thuộc quan liêu, thủ tục rườm rà", tick: false },
+  { en: "pearl (n) /pɜːrl/", vn: "ngọc trai", tick: false },
+  { en: "gem (n) /dʒem/", vn: "đá quý, viên ngọc", tick: false },
+  { en: "epilepsy (n) /ˈepɪlepsi/", vn: "bệnh động kinh", tick: false },
+  { en: "oyster (n) /ˈɔɪstər/", vn: "con hàu", tick: false },
+  { en: "mussel (n) /ˈmʌsl/", vn: "con trai sông, con vẹm", tick: false },
+  { en: "mollusc (n) /ˈmɑːləsk/", vn: "động vật thân mềm (sò, ốc, mực...)", tick: false },
+  { en: "fluid (n/adj) /ˈfluːɪd/", vn: "chất lưu (lỏng/khí) / linh hoạt, dễ thay đổi", tick: false },
+  { en: "lustrous (adj) /ˈlʌstrəs/", vn: "bóng rực rỡ, có ánh kim", tick: false },
+  { en: "surgical (adj) /ˈsɜːrdʒɪkl/", vn: "thuộc phẫu thuật", tick: false },
+  { en: "nucleus (n) /ˈnuːkliəs/", vn: "hạt nhân, tâm điểm", tick: false },
+  { en: "puff (n/v) /pʌf/", vn: "luồng khí, phụt khói / thổi, phồng lên", tick: false },
+  { en: "transplant (v/n) /trænsˈplænt/", vn: "cấy ghép (nội tạng/cây trồng) / sự cấy ghép", tick: false },
+  { en: "spherical (adj) /ˈsferɪkl/", vn: "có hình cầu", tick: false },
+  { en: "bead (n) /biːd/", vn: "hạt chuỗi, giọt tròn", tick: false },
+  { en: "luster (n) /ˈlʌstər/", vn: "vẻ ánh kim, độ bóng mượt", tick: false },
+  { en: "accumulate (v) /əˈkjuːmjəleɪt/", vn: "tích tụ, tích lũy", tick: false },
+  { en: "cure (v/n) /kjʊr/", vn: "chữa trị / phương thuốc, sự chữa lành", tick: false },
+  { en: "defence (n) /dɪˈfens/", vn: "sự phòng thủ, cơ chế tự vệ", tick: false },
+  { en: "seaweed (n) /ˈsiːwiːd/", vn: "rong biển, tảo biển", tick: false },
+  { en: "nutritious (adj) /nuˈtrɪʃəs/", vn: "bổ dưỡng, giàu dinh dưỡng", tick: false },
+  { en: "trace (n/v) /treɪs/", vn: "dấu vết, vết tích / dò tìm, theo vết", tick: false },
+  { en: "mineral (n/adj) /ˈmɪnərəl/", vn: "khoáng chất / thuộc khoáng sản", tick: false },
+  { en: "copper (n) /ˈkɑːpər/", vn: "đồng (kim loại)", tick: false },
+  { en: "erosion (n) /ɪˈroʊʒn/", vn: "sự xói mòn, sự ăn mòn", tick: false },
+  { en: "indeed (adv) /ɪnˈdiːd/", vn: "quả thực, thực sự", tick: false },
+  { en: "incidence (n) /ˈɪnsədəns/", vn: "tỷ lệ mắc bệnh, sự xuất hiện", tick: false },
+  { en: "goitre (n) /ˈɡɔɪtər/", vn: "bệnh bướu cổ", tick: false },
+  { en: "attribute (v/n) /əˈtrɪbjuːt/", vn: "quy cho là (~ to sth) / thuộc tính, đặc tính", tick: false }
+],
+
+10:[
+  { en: "nut (n) /nʌt/", vn: "hạt cứng, quả hạch", tick: false },
+  { en: "berry (n) /ˈberi/", vn: "quả mọng", tick: false },
+  { en: "tutu (n) /ˈtuːtuː/", vn: "váy xòe ngắn (dành cho vũ công ballet)", tick: false },
+  { en: "cape (n) /keɪp/", vn: "áo áo khoác không tay, mũi đất", tick: false },
+  { en: "gooseberry (n) /ˈɡuːsberi/", vn: "quả lý karam (loại quả mọng chua)", tick: false },
+  { en: "sow (v) /soʊ/", vn: "gieo hạt, gieo mầm", tick: false },
+  { en: "confectionery (n) /kənˈfekʃəneri/", vn: "bánh kẹo, ngành sản xuất bánh kẹo", tick: false },
+  { en: "can (n) /kæn/", vn: "hộp kim loại, lon", tick: false },
+  { en: "leather (n) /ˈleðər/", vn: "da thuộc, đồ da", tick: false },
+  { en: "profitable (adj) /ˈprɑːfɪtəbl/", vn: "sinh lời, có lợi nhuận", tick: false },
+  { en: "confine (v) /kənˈfaɪn/", vn: "giới hạn, hạn chế, giam giữ (~ to sth)", tick: false },
+  { en: "unmistakable (adj) /ˌʌnmɪˈsteɪkəbl/", vn: "không thể nhầm lẫn, rõ ràng", tick: false },
+  { en: "lettuce (n) /ˈletɪs/", vn: "rau xà lách", tick: false },
+  { en: "turn (v/n) /tɜːrn/", vn: "xoay, biến đổi / lượt, sự thay đổi", tick: false },
+  { en: "identification (n) /aɪˌdentɪfɪˈkeɪʃn/", vn: "sự nhận dạng, giấy tờ tùy thân", tick: false },
+  { en: "facilitate (v) /fəˈsɪlɪteɪt/", vn: "tạo điều kiện thuận lợi, làm cho dễ dàng", tick: false },
+  { en: "precise (adj) /prɪˈsaɪs/", vn: "chính xác, tỉ mỉ", tick: false },
+  { en: "zone (n) /zoʊn/", vn: "vùng, khu vực", tick: false },
+  { en: "algae (n) /ˈældʒiː/", vn: "tảo (thực vật thủy sinh)", tick: false },
+  { en: "flat (adj) /flæt/", vn: "bằng phẳng, nông, dẹt", tick: false },
+  { en: "tide (n) /taɪd/", vn: "thủy triều", tick: false },
+  { en: "necklace (n) /ˈnekləs/", vn: "vòng cổ, dây chuyền", tick: false },
+  { en: "bull (n) /bʊl/", vn: "con bò bò đực, động vật đực to lớn", tick: false },
+  { en: "kelp (n) /kelp/", vn: "tảo bẹ (loại tảo biển lớn)", tick: false },
+  { en: "strap (n/v) /stræp/", vn: "dây quai, dây buộc / buộc chặt", tick: false },
+  { en: "tough (adj) /tʌf/", vn: "dẻo dai, chắc, khắc nghiệt", tick: false },
+  { en: "specimen (n) /ˈspesɪmən/", vn: "mẫu vật, bệnh phẩm", tick: false },
+  { en: "resist (v) /rɪˈzɪst/", vn: "kháng lại, chống lại, chịu đựng", tick: false },
+  { en: "immerse (v) /ɪˈmɜːrs/", vn: "ngâm, đắm chìm vào (~ in sth)", tick: false },
+  { en: "propagation (n) /ˌprɑːpəˈɡeɪʃn/", vn: "sự nhân giống (thực vật), sự lan truyền", tick: false },
+  { en: "spore (n) /spɔːr/", vn: "bào tử", tick: false },
+  { en: "fertilisation (n) /ˌfɜːrtələˈzeɪʃn/", vn: "sự thụ phấn, sự thụ tinh, sự bón phân", tick: false },
+  { en: "nourishment (n) /ˈnɜːrɪʃmənt/", vn: "chất dinh dưỡng, sự nuôi dưỡng", tick: false },
+  { en: "holdfast (n) /ˈhoʊldfæst/", vn: "bộ phận bám (của tảo biển), rễ bám", tick: false },
+  { en: "organ (n) /ˈɔːrɡən/", vn: "cơ quan (trong cơ thể)", tick: false },
+  { en: "float (v/n) /floʊt/", vn: "nổi, trôi bồng bềnh / phao nổi", tick: false },
+  { en: "buoyancy (n) /ˈbɔɪənsi/", vn: "sức nổi, sự nổi bật, sự hân hoan", tick: false },
+  { en: "dehydration (n) /ˌdiːhaɪˈdreɪʃn/", vn: "sự mất nước, sự làm khô", tick: false },
+  { en: "stem (n/v) /stem/", vn: "thân cây, cuống / bắt nguồn từ (~ from sth)", tick: false },
+  { en: "swollen (adj) /ˈswoʊlən/", vn: "sưng phồng, phồng to", tick: false },
+  { en: "nodule (n) /ˈnɑːdʒuːl/", vn: "nốt sần, củ nhỏ (ở rễ cây)", tick: false },
+  { en: "fluid (n/adj) /ˈfluːɪd/", vn: "chất lưu (lỏng/khí) / linh hoạt", tick: false },
+  { en: "mucilage (n) /ˈmjuːsɪlɪdʒ/", vn: "chất nhầy (ở thực vật/tảo)", tick: false },
+  { en: "moist (adj) /mɔɪst/", vn: "ẩm ướt, ẩm nhẹ", tick: false },
+  { en: "emperor (n) /ˈempərər/", vn: "hoàng đế", tick: false },
+  { en: "imperial (adj) /ɪmˈpɪriəl/", vn: "thuộc đế quốc, thuộc hoàng gia", tick: false },
+  { en: "beneath (prep/adv) /bɪˈniːθ/", vn: "ở dưới, ở phía dưới", tick: false },
+  { en: "servant (n) /ˈsɜːrvənt/", vn: "người người làm, người đầy tớ", tick: false },
+  { en: "herbalist (n) /ˈhɜːrbəlɪst/", vn: "thầy thuốc đông y, người trồng/bán thảo dược", tick: false },
+  { en: "infusion (n) /ɪnˈfjuːʒn/", vn: "sự hãm (trà/thảo mộc), sự truyền vào", tick: false },
+  { en: "accidentally (adv) /ˌæksɪˈdentəli/", vn: "vô tình, tình cờ", tick: false },
+  { en: "tomb (n) /tuːm/", vn: "ngôi mộ, lăng mộ", tick: false },
+  { en: "firmly (adv) /ˈfɜːrmli/", vn: "vững chắc, kiên quyết", tick: false },
+  { en: "monk (n) /mʌŋk/", vn: "nhà sư, nhà tu hành", tick: false },
+  { en: "sponsorship (n) /ˈspɑːnsərʃɪp/", vn: "sự tài trợ, sự bảo trợ", tick: false },
+  { en: "monastery (n) /ˈmɑːnəsteri/", vn: "tu viện", tick: false },
+  { en: "brief (adj/n) /briːf/", vn: "vắn tắt, ngắn gọn / bản tóm tắt", tick: false },
+  { en: "missionary (n/adj) /ˈmɪʃəneri/", vn: "nhà truyền giáo / thuộc truyền giáo", tick: false },
+  { en: "import (v/n) /ɪmˈpɔːrt/", vn: "nhập khẩu / hàng nhập khẩu", tick: false },
+  { en: "encroach (v) /ɪnˈkroʊtʃ/", vn: "xâm phạm, lấn chiếm (~ on/upon sth)", tick: false },
+  { en: "consignment (n) /kənˈsaɪnmənt/", vn: "lô hàng gửi, sự ký gửi", tick: false },
+  { en: "monopoly (n) /məˈnɑːpəli/", vn: "sự độc quyền", tick: false },
+  { en: "curiosity (n) /ˌkjʊriˈɑːsəti/", vn: "sự tò mò, vật kỳ lạ/độc đáo", tick: false },
+  { en: "transaction (n) /trænˈzækʃn/", vn: "giao dịch (thương mại/ngân hàng)", tick: false },
+  { en: "punitive (adj) /ˈpjuːnətɪv/", vn: "trừng phạt, nhằm trừng phạt", tick: false },
+  { en: "unforeseen (adj) /ˌʌnfɔːrˈsiːn/", vn: "không dự kiến trước, bất ngờ", tick: false },
+  { en: "smuggle (v) /ˈsmʌɡl/", vn: "buôn lậu", tick: false },
+  { en: "adulteration (n) /əˌdʌltəˈreɪʃn/", vn: "sự pha trộn tạp chất, sự làm giả", tick: false },
+  { en: "astonish (v) /əˈstɑːnɪʃ/", vn: "làm ngạc nhiên, làm kinh ngạc", tick: false },
+  { en: "excise (n/v) /ˈeksaɪz/", vn: "thuế tiêu thụ đặc biệt / cắt bỏ", tick: false },
+  { en: "brew (v/n) /bruː/", vn: "pha (trà/cà phê), ủ (bia) / mẻ bia/trà", tick: false },
+  { en: "impetus (n) /ˈɪmpɪtəs/", vn: "động lực, sức đẩy, sự thúc đẩy", tick: false },
+  { en: "nursery (n) /ˈnɜːrsəri/", vn: "vườn ươm cây, phòng trẻ em", tick: false },
+  { en: "usher (v/n) /ˈʌʃər/", vn: "mở ra, dẫn lối / người dẫn chỗ", tick: false },
+  { en: "clipper (n) /ˈklɪpər/", vn: "thuyền buồm chở trà nhanh (thế kỷ 19)", tick: false },
+  { en: "sleek (adj) /sliːk/", vn: "kiểu dáng mượt mà, bóng bẩy, thuôn gọn", tick: false },
+  { en: "mast (n) /mæst/", vn: "cột buồm, cột phát sóng", tick: false }
+],
+11: [
+
+  ],
+
+
+};
+
+const lessonAudios = {
+  1: "audio/Lesson 1 Vocab.wav",
+  2: "audio/Lesson 2 Vocab.wav",
+
+
+};
+
+let currList = 1,
+    listCopy = [],
+    index = 0;
+
+let totalWords = 0;
+let knownCount = 0;
+
+let reviewMode = "vn-en";
+
+// Trạng thái Hiện / Ẩn nghĩa
+let meaningsVisible = true;
+
+/********** LOAD LIST **********/
+function loadList(){
+
+  currList = document.getElementById("wordList").value;
+
+  listCopy = [...data[currList]];
+
+  totalWords = listCopy.length;
+
+  knownCount = 0;
+
+  updateCounter();
+
+  renderWords();
+
+  loadExercises();
+
+  setMode(reviewMode);
+
+}
+
+function updateCounter(){
+  document.getElementById("progressCounter").innerText =
+    `Đã biết ${knownCount} / ${totalWords}`;
+}
+function setMode(mode){
+
+   reviewMode = mode;
+
+   document.getElementById("btnVNEN")
+      .style.background =
+      mode==="vn-en"
+      ? "#ffb3ba"
+      : "#a0e7e5";
+
+   document.getElementById("btnENVN")
+      .style.background =
+      mode==="en-vn"
+      ? "#ffb3ba"
+      : "#a0e7e5";
+
+   nextWord();
+
+}
+
+document.getElementById("wordList").onchange = loadList;
+loadList();
+
+function speakWord(text){
+
+  speechSynthesis.cancel();
+
+  let cleanText = text;
+
+  // bỏ phiên âm /.../
+  cleanText = cleanText.split("/")[0];
+
+  // bỏ loại từ (n), (v), (adj), (phr v)...
+  cleanText = cleanText.replace(/\(.*?\)/g,"").trim();
+
+  const utter = new SpeechSynthesisUtterance(cleanText);
+
+  utter.lang = "en-US";
+  utter.rate = 1;
+  utter.pitch = 1;
+  utter.volume = 1;
+
+  speechSynthesis.speak(utter);
+}
+
+/********** RENDER & SORT **********/
+function renderWords(){
+
+  const box = document.getElementById("wordContainer");
+
+  box.innerHTML = "";
+
+  // Nếu đang ở chế độ ẩn nghĩa
+  // thì danh sách mới cũng phải ẩn nghĩa
+  if (!meaningsVisible) {
+      box.classList.add("hide-all-meanings");
+  } else {
+      box.classList.remove("hide-all-meanings");
+  }
+
+
+  let sorted = [...data[currList]].sort((a,b)=>b.tick - a.tick);
+
+  sorted.forEach(item=>{
+
+    let realIndex = data[currList].indexOf(item);
+
+    box.innerHTML += `
+      <div class="word-row">
+
+        <span class="word-text">
+
+          <span 
+            class="en-word"
+            onclick="toggleOneMeaning(this)"
+            title="Click để hiện / ẩn nghĩa"
+          >
+            ${item.en}:
+          </span>
+
+          <span class="vn-word">
+            ${item.vn}
+          </span>
+
+          <i class="fa-solid fa-volume-high speaker-icon"
+             onclick="event.stopPropagation();speakWord(\`${item.en}\`)">
+          </i>
+
+        </span>
+
+        <input
+          type="checkbox"
+          ${item.tick ? "checked" : ""}
+          onclick="event.stopPropagation(); toggleTick(${realIndex})">
+
+      </div>
+    `;
+  });
+
+}
+
+/********** HIỆN / ẨN NGHĨA **********/
+
+// Nút Hiện / Ẩn toàn bộ nghĩa
+function toggleAllMeanings() {
+
+    const wordList = document.getElementById("wordContainer");
+    const button = document.getElementById("toggleMeaningBtn");
+    const meanings = wordList.querySelectorAll(".vn-word");
+
+    meaningsVisible = !meaningsVisible;
+
+    if (meaningsVisible) {
+
+        // HIỆN TẤT CẢ
+        wordList.classList.remove("hide-all-meanings");
+
+        meanings.forEach(word => {
+            word.classList.remove("show-individual");
+            word.style.visibility = "visible";
+        });
+
+        button.innerHTML = "🙈 Ẩn nghĩa";
+
+    } else {
+
+        // ẨN TẤT CẢ
+        wordList.classList.add("hide-all-meanings");
+
+        meanings.forEach(word => {
+            word.classList.remove("show-individual");
+            word.style.visibility = "";
+        });
+
+        button.innerHTML = "👁️ Hiện nghĩa";
+    }
+}
+
+
+// Click từng từ tiếng Anh
+function toggleOneMeaning(enWord) {
+
+    const vnWord = enWord.nextElementSibling;
+
+    if (!vnWord) return;
+
+
+    // Nếu đang ẨN TOÀN BỘ
+    // click từ nào thì hiện riêng nghĩa từ đó
+    if (!meaningsVisible) {
+
+        vnWord.classList.toggle("show-individual");
+
+    } 
+    
+    // Nếu đang HIỆN TOÀN BỘ
+    // click từ nào thì ẩn / hiện riêng từ đó
+    else {
+
+        if (vnWord.style.visibility === "hidden") {
+
+            vnWord.style.visibility = "visible";
+
+        } else {
+
+            vnWord.style.visibility = "hidden";
+
+        }
+
+    }
+}
+
+/********** TICK UPDATE **********/
+function toggleTick(realIndex){
+  data[currList][realIndex].tick = !data[currList][realIndex].tick;
+  renderWords();
+}
+
+/********** REVIEW **********/
+function nextWord(){
+  document.getElementById("answer").innerHTML="";
+  if(listCopy.length===0){
+    document.getElementById("vietWord").innerHTML="🎉 Bạn đã học xong hết!";
+    return;
+  }
+  index=Math.floor(Math.random()*listCopy.length);
+if(reviewMode==="vn-en"){
+
+document.getElementById("vietWord").innerHTML =
+listCopy[index].vn;
+
+}
+else{
+
+document.getElementById("vietWord").innerHTML =
+listCopy[index].en;
+
+}
+}
+
+function know(){
+  firework();
+  knownCount++;
+  listCopy.splice(index,1);
+  updateCounter();
+  nextWord();
+}
+
+function dontKnow(){
+
+if(reviewMode==="vn-en"){
+
+document.getElementById("answer").innerHTML =
+listCopy[index].en;
+
+}
+else{
+
+document.getElementById("answer").innerHTML =
+listCopy[index].vn;
+
+}
+
+}
+/********** EXERCISES **********/
+function loadExercises(){
+  const box=document.getElementById("exercise");
+  box.innerHTML="";
+  exercises[currList].forEach((item,i)=>{
+    box.innerHTML+=`
+    <div style="margin:10px 0;">
+      ${i+1}. ${item.q}
+      <input id="ex${i}">
+      <button onclick="checkEx(${i})">Check</button>
+      <span id="res${i}" class="result"></span>
+    </div>`;
+  });
+}
+
+function checkEx(i){
+  const user = document.getElementById("ex"+i).value.trim().toLowerCase();
+  const ans = exercises[currList][i].a.toLowerCase();
+  const box = document.getElementById("res"+i);
+
+  if(user === ans) {
+    box.innerHTML = "✔ Correct";
+    box.style.color = "#28a745"; // chữ Correct màu xanh lá
+    firework(); // gọi pháo hoa
+  } else {
+    box.innerHTML = "✘ " + exercises[currList][i].a;
+    box.style.color = "#D02752"; // chữ sai màu đỏ
+  }
+}
+
+/********** FIREWORK **********/
+function firework(){
+  for(let i=0;i<25;i++){
+    const c=document.createElement("div");
+    c.className="confetti";
+    c.style.setProperty("--x",(Math.random()-.5)*600+"px");
+    c.style.setProperty("--y",(Math.random()-.5)*600+"px");
+    c.style.backgroundColor=`hsl(${Math.random()*360},90%,60%)`;
+    document.body.appendChild(c);
+    setTimeout(()=>c.remove(),900);
+  }
+}
+</script>
+
+<script>
+/* =========================================================
+   🐸 FROG VOCABULARY HUNT
+   ========================================================= */
+
+let frogGameWords = [];
+let frogQuestionDeck = [];
+let frogCurrentWord = null;
+
+let frogContinuousCorrect = 0;
+let frogWrongStreak = 0;
+let frogCorrectTotal = 0;
+
+let frogGameEnded = false;
+
+/* =========================================================
+   LẤY NGHĨA ĐẦU TIÊN
+   Ví dụ:
+   "tham gia, gia nhập, kết nối"
+   → "tham gia"
+   ========================================================= */
+
+function getFirstMeaning(vn) {
+
+  if (!vn) return "";
+
+  return vn
+    .split(",")[0]
+    .trim();
+
+}
+
+
+/* =========================================================
+   LẤY TỪ TIẾNG ANH SẠCH
+   "join (v) /dʒɔɪn/"
+   → "join"
+   ========================================================= */
+
+function getCleanEnglish(en) {
+
+  if (!en) return "";
+
+  let word = en;
+
+  // bỏ phần IPA
+  word = word.split("/")[0];
+
+  // bỏ loại từ
+  word = word.replace(/\(.*?\)/g, "");
+
+  return word.trim();
+
+}
+
+
+/* =========================================================
+   ÂM THANH NHẸ - KHÔNG CẦN FILE MP3
+   ========================================================= */
+
+let frogAudioContext = null;
+
+function frogSound(type) {
+
+  try {
+
+    if (!frogAudioContext) {
+      frogAudioContext =
+        new (window.AudioContext ||
+             window.webkitAudioContext)();
+    }
+
+    const ctx = frogAudioContext;
+
+    if (ctx.state === "suspended") {
+      ctx.resume();
+    }
+
+
+    // =====================================
+    // 🪰 ẾCH ĂN ĐÚNG
+    // =====================================
+    if (type === "correct") {
+
+      // Âm "boing" chính
+      const osc1 = ctx.createOscillator();
+      const gain1 = ctx.createGain();
+
+      osc1.type = "sine";
+
+      osc1.frequency.setValueAtTime(
+        420,
+        ctx.currentTime
+      );
+
+      osc1.frequency.exponentialRampToValueAtTime(
+        900,
+        ctx.currentTime + 0.16
+      );
+
+      gain1.gain.setValueAtTime(
+        0.0001,
+        ctx.currentTime
+      );
+
+      gain1.gain.exponentialRampToValueAtTime(
+        0.22,
+        ctx.currentTime + 0.025
+      );
+
+      gain1.gain.exponentialRampToValueAtTime(
+        0.0001,
+        ctx.currentTime + 0.18
+      );
+
+      osc1.connect(gain1);
+      gain1.connect(ctx.destination);
+
+      osc1.start();
+      osc1.stop(ctx.currentTime + 0.2);
+
+
+      // Âm "ting" nhỏ khi bắt được ruồi
+      const osc2 = ctx.createOscillator();
+      const gain2 = ctx.createGain();
+
+      osc2.type = "triangle";
+
+      osc2.frequency.setValueAtTime(
+        950,
+        ctx.currentTime + 0.08
+      );
+
+      osc2.frequency.exponentialRampToValueAtTime(
+        1400,
+        ctx.currentTime + 0.22
+      );
+
+      gain2.gain.setValueAtTime(
+        0.0001,
+        ctx.currentTime
+      );
+
+      gain2.gain.exponentialRampToValueAtTime(
+        0.12,
+        ctx.currentTime + 0.09
+      );
+
+      gain2.gain.exponentialRampToValueAtTime(
+        0.0001,
+        ctx.currentTime + 0.25
+      );
+
+      osc2.connect(gain2);
+      gain2.connect(ctx.destination);
+
+      osc2.start(ctx.currentTime + 0.08);
+      osc2.stop(ctx.currentTime + 0.28);
+
+      return;
+    }
+
+
+    // =====================================
+    // ❌ SAI
+    // =====================================
+    if (type === "wrong") {
+
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+
+      osc.type = "sawtooth";
+
+      osc.frequency.setValueAtTime(
+        180,
+        ctx.currentTime
+      );
+
+      osc.frequency.exponentialRampToValueAtTime(
+        75,
+        ctx.currentTime + 0.25
+      );
+
+      gain.gain.setValueAtTime(
+        0.0001,
+        ctx.currentTime
+      );
+
+      gain.gain.exponentialRampToValueAtTime(
+        0.13,
+        ctx.currentTime + 0.02
+      );
+
+      gain.gain.exponentialRampToValueAtTime(
+        0.0001,
+        ctx.currentTime + 0.28
+      );
+
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+
+      osc.start();
+      osc.stop(ctx.currentTime + 0.3);
+
+      return;
+    }
+
+
+    // =====================================
+    // 🎉 THẮNG
+    // =====================================
+    if (type === "win") {
+
+      [523, 659, 784, 1046].forEach(
+        (freq, i) => {
+
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+
+          osc.type = "sine";
+
+          const start =
+            ctx.currentTime + i * 0.09;
+
+          osc.frequency.setValueAtTime(
+            freq,
+            start
+          );
+
+          gain.gain.setValueAtTime(
+            0.0001,
+            start
+          );
+
+          gain.gain.exponentialRampToValueAtTime(
+            0.14,
+            start + 0.02
+          );
+
+          gain.gain.exponentialRampToValueAtTime(
+            0.0001,
+            start + 0.18
+          );
+
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+
+          osc.start(start);
+          osc.stop(start + 0.2);
+        }
+      );
+
+      return;
+    }
+
+
+    // =====================================
+    // 💦 THUA
+    // =====================================
+    if (type === "lose") {
+
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+
+      osc.type = "triangle";
+
+      osc.frequency.setValueAtTime(
+        350,
+        ctx.currentTime
+      );
+
+      osc.frequency.exponentialRampToValueAtTime(
+        80,
+        ctx.currentTime + 0.5
+      );
+
+      gain.gain.setValueAtTime(
+        0.0001,
+        ctx.currentTime
+      );
+
+      gain.gain.exponentialRampToValueAtTime(
+        0.15,
+        ctx.currentTime + 0.03
+      );
+
+      gain.gain.exponentialRampToValueAtTime(
+        0.0001,
+        ctx.currentTime + 0.55
+      );
+
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+
+      osc.start();
+      osc.stop(ctx.currentTime + 0.6);
+    }
+
+  } catch (e) {
+    console.log("Frog sound error:", e);
+  }
+}
+
+/* =========================================================
+   RANDOM
+   ========================================================= */
+
+function frogRandom(arr) {
+
+  return arr[
+    Math.floor(Math.random() * arr.length)
+  ];
+
+}
+
+function createFrogQuestionDeck() {
+
+  const currentData = data[currList] || [];
+
+  // Sao chép danh sách từ vựng
+  frogQuestionDeck = [...currentData];
+
+  // Xáo ngẫu nhiên toàn bộ danh sách
+  for (let i = frogQuestionDeck.length - 1; i > 0; i--) {
+
+    const j = Math.floor(Math.random() * (i + 1));
+
+    [
+      frogQuestionDeck[i],
+      frogQuestionDeck[j]
+    ] = [
+      frogQuestionDeck[j],
+      frogQuestionDeck[i]
+    ];
+  }
+
+  console.log(
+    "🐸 Frog question deck:",
+    frogQuestionDeck.map(word => getCleanEnglish(word.en))
+  );
+}
+
+
+/* =========================================================
+   TẠO 4 ĐÁP ÁN
+   ========================================================= */
+
+function createFrogOptions(correctWord) {
+
+  const currentData = data[currList] || [];
+
+  const correctEnglish =
+    getCleanEnglish(correctWord.en);
+
+  let pool = currentData
+    .filter(item =>
+      getCleanEnglish(item.en) !== correctEnglish
+    );
+
+  // lấy 3 từ sai
+  pool.sort(() => Math.random() - .5);
+
+  let options = [
+    correctWord,
+    ...pool.slice(0, 3)
+  ];
+
+  // nếu bài có ít hơn 4 từ
+  // vẫn không làm game crash
+  options = options.slice(0, 4);
+
+  return options.sort(
+    () => Math.random() - .5
+  );
+
+}
+
+
+/* =========================================================
+   VẼ 4 CON RUỒI
+   ========================================================= */
+
+function renderFrogFlies() {
+
+  const zone =
+    document.getElementById("flyZone");
+
+  zone.innerHTML = "";
+
+  if (!frogCurrentWord) return;
+
+  const options =
+    createFrogOptions(frogCurrentWord);
+
+  options.forEach((item, index) => {
+
+    const fly =
+      document.createElement("div");
+
+    fly.className =
+      `vocab-fly fly-${index}`;
+
+    fly.dataset.correct =
+      getCleanEnglish(item.en) ===
+      getCleanEnglish(frogCurrentWord.en)
+        ? "true"
+        : "false";
+
+    const body =
+      document.createElement("div");
+
+    body.className = "fly-body";
+
+    const face =
+      document.createElement("span");
+
+    face.className = "fly-face";
+
+    face.innerHTML = "🪰";
+
+    const word =
+      document.createElement("span");
+
+    word.textContent =
+      getCleanEnglish(item.en);
+
+    body.appendChild(face);
+    body.appendChild(word);
+
+    fly.appendChild(body);
+
+    fly.onclick =
+      () => catchFrogFly(fly);
+
+    zone.appendChild(fly);
+
+  });
+
+}
+
+
+/* =========================================================
+   BẮT RUỒI
+   ========================================================= */
+
+function catchFrogFly(fly) {
+
+  if (frogGameEnded) return;
+
+  // tránh click nhiều lần
+  if (fly.dataset.clicked === "true") return;
+
+  fly.dataset.clicked = "true";
+
+  const isCorrect =
+    fly.dataset.correct === "true";
+
+if (isCorrect) {
+
+    frogCorrect(fly);
+
+} else {
+
+    frogWrong(fly);
+
+}
+}
+
+
+/* =========================================================
+   ĐÚNG
+   ========================================================= */
+
+function frogCorrect(targetFly) {
+
+  frogSound("correct");
+
+  frogContinuousCorrect++;
+
+  frogWrongStreak = 0;
+
+  frogCorrectTotal++;
+
+  updateFrogScore();
+
+animateTongue(targetFly);
+
+  growFrog();
+
+  setTimeout(() => {
+
+    if (frogContinuousCorrect >= 10) {
+
+      frogWin(
+        "🔥 10 câu liên tục chính xác!"
+      );
+
+      return;
+
+    }
+
+    // Nếu đã ăn hết từ của bài
+if (frogQuestionDeck.length === 0) {
+
+  frogWin(
+    "🐸 Ếch đã hoàn thành một vòng toàn bộ từ vựng của bài!"
+  );
+
+  return;
+}
+
+
+    nextFrogQuestion();
+
+  }, 500);
+
+
+targetFly.style.pointerEvents = "none";
+
+setTimeout(() => {
+
+  targetFly.style.opacity = "0";
+  targetFly.style.transform = "scale(0.2)";
+
+}, 220);
+
+}
+
+
+
+
+
+/* =========================================================
+   SAI
+   ========================================================= */
+
+function frogWrong() {
+
+  frogSound("wrong");
+
+  frogWrongStreak++;
+
+  frogContinuousCorrect = 0;
+
+  updateFrogScore();
+
+  shrinkFrog();
+
+  // hiệu ứng rung game
+  const game =
+    document.getElementById("frogGame");
+
+  game.animate(
+    [
+      { transform: "translateX(0)" },
+      { transform: "translateX(-8px)" },
+      { transform: "translateX(8px)" },
+      { transform: "translateX(-5px)" },
+      { transform: "translateX(0)" }
+    ],
+    {
+      duration: 280
+    }
+  );
+
+  if (frogWrongStreak >= 2) {
+
+    setTimeout(() => {
+
+      frogLose();
+
+    }, 350);
+
+    return;
+
+  }
+
+  // Cho HS chọn lại câu hiện tại
+  setTimeout(() => {
+
+    const flies =
+      document.querySelectorAll(".vocab-fly");
+
+    flies.forEach(fly => {
+
+      fly.dataset.clicked = "false";
+
+    });
+
+  }, 300);
+
+}
+
+
+/* =========================================================
+   LƯỠI ẾCH
+   ========================================================= */
+
+function animateTongue(targetFly) {
+
+  const tongue = document.getElementById("frogTongue");
+  const game = document.getElementById("frogGame");
+  const mouth = document.querySelector(".frog-mouth");
+
+  if (!targetFly || !mouth || !game) return;
+
+  // Tọa độ của game
+  const gameRect = game.getBoundingClientRect();
+
+  // =========================
+  // ĐIỂM XUẤT PHÁT = MIỆNG ẾCH
+  // =========================
+  const mouthRect = mouth.getBoundingClientRect();
+
+  const startX =
+    mouthRect.left +
+    mouthRect.width / 2 -
+    gameRect.left;
+
+  const startY =
+    mouthRect.top +
+    mouthRect.height / 2 -
+    gameRect.top;
+
+
+  // =========================
+  // ĐIỂM ĐẾN = TÂM BẢNG RUỒI
+  // =========================
+  const flyRect = targetFly.getBoundingClientRect();
+
+  const targetX =
+    flyRect.left +
+    flyRect.width / 2 -
+    gameRect.left;
+
+  const targetY =
+    flyRect.top +
+    flyRect.height / 2 -
+    gameRect.top;
+
+
+  // =========================
+  // TÍNH HƯỚNG
+  // =========================
+  const dx = targetX - startX;
+  const dy = targetY - startY;
+
+  const distance = Math.sqrt(
+    dx * dx + dy * dy
+  );
+
+  const angle =
+    Math.atan2(dy, dx) * 180 / Math.PI;
+
+
+  // =========================
+  // ĐẶT LƯỠI ĐÚNG TẠI MIỆNG
+  // =========================
+  tongue.style.left = startX + "px";
+  tongue.style.top = startY + "px";
+
+  tongue.style.width = "0px";
+  tongue.style.height = "8px";
+
+  tongue.style.transformOrigin = "0 50%";
+
+  tongue.style.transform =
+    `rotate(${angle}deg)`;
+
+
+  // =========================
+  // KÍCH HOẠT ANIMATION
+  // =========================
+  tongue.classList.remove("active");
+
+  // ép trình duyệt render lại
+  void tongue.offsetWidth;
+
+  tongue.classList.add("active");
+
+  // kéo lưỡi tới đúng bảng ruồi
+  requestAnimationFrame(() => {
+    tongue.style.width = distance + "px";
+  });
+
+
+  // =========================
+  // THU LƯỠI LẠI
+  // =========================
+  setTimeout(() => {
+
+    tongue.style.width = "0px";
+
+    setTimeout(() => {
+      tongue.classList.remove("active");
+    }, 280);
+
+  }, 400);
+}
+
+/* =========================================================
+   ẾCH LỚN DẦN
+   ========================================================= */
+
+function growFrog() {
+
+  const frog =
+    document.getElementById("frogCharacter");
+
+  frog.classList.remove(
+    "shrink1",
+    "shrink2"
+  );
+
+  if (frogContinuousCorrect >= 7) {
+
+    frog.classList.add("grow3");
+
+  } else if (frogContinuousCorrect >= 4) {
+
+    frog.classList.add("grow2");
+
+  } else if (frogContinuousCorrect >= 2) {
+
+    frog.classList.add("grow1");
+
+  }
+
+}
+
+
+/* =========================================================
+   ẾCH NHỎ DẦN
+   ========================================================= */
+
+function shrinkFrog() {
+
+  const frog =
+    document.getElementById("frogCharacter");
+
+  frog.classList.remove(
+    "grow1",
+    "grow2",
+    "grow3"
+  );
+
+  if (frogWrongStreak === 1) {
+
+    frog.classList.add("shrink1");
+
+  }
+
+  if (frogWrongStreak >= 2) {
+
+    frog.classList.add("shrink2");
+
+  }
+
+}
+
+
+/* =========================================================
+   SCORE
+   ========================================================= */
+
+function updateFrogScore() {
+
+  const score =
+    document.getElementById("frogScore");
+
+  score.innerHTML =
+    `🔥 Liên tục: ${frogContinuousCorrect}/10
+     &nbsp; | &nbsp;
+     ❌ ${frogWrongStreak}/2`;
+
+}
+
+
+/* =========================================================
+   CÂU TIẾP THEO
+   ========================================================= */
+
+function nextFrogQuestion() {
+
+  if (frogGameEnded) return;
+
+
+  // Không có dữ liệu
+  if (!frogQuestionDeck.length) {
+
+    frogWin(
+      "🐸 Ếch đã đi hết một vòng toàn bộ từ vựng của bài!"
+    );
+
+    return;
+  }
+
+
+  // =====================================
+  // LẤY TỪ TIẾP THEO TRONG BỘ ĐÃ XÁO
+  // =====================================
+
+  frogCurrentWord = frogQuestionDeck.shift();
+
+
+  // Hiển thị nghĩa đầu tiên
+  document.getElementById("frogQuestion").innerText =
+    getFirstMeaning(frogCurrentWord.vn);
+
+
+  // Tạo 4 lựa chọn
+  renderFrogFlies();
+}
+
+/* =========================================================
+   WIN
+   ========================================================= */
+
+function frogWin(reason) {
+
+  frogGameEnded = true;
+
+  frogSound("win");
+
+  document.getElementById(
+    "frogMessageTitle"
+  ).innerHTML =
+    "🎉 TUYỆT VỜI!";
+
+  document.getElementById(
+    "frogMessageText"
+  ).innerHTML =
+    `${reason}<br><br>
+     🐸 Ếch đã trở thành vua của ao!`;
+
+  document.getElementById(
+    "frogMessage"
+  ).classList.add("show");
+
+}
+
+
+/* =========================================================
+   LOSE
+   ========================================================= */
+
+function frogLose() {
+
+  frogGameEnded = true;
+
+  frogSound("lose");
+
+  document.getElementById(
+    "frogMessageTitle"
+  ).innerHTML =
+    "💦 Ôi! Ếch bị hụt mất rồi!";
+
+  document.getElementById(
+    "frogMessageText"
+  ).innerHTML =
+    `Bạn sai 2 lần liên tục.<br>
+     Đừng lo, thử lại và bắt ruồi thật chính xác nhé! 🐸`;
+
+  document.getElementById(
+    "frogMessage"
+  ).classList.add("show");
+
+}
+
+
+/* =========================================================
+   START GAME
+   ========================================================= */
+
+function startFrogGame() {
+
+  frogGameEnded = false;
+
+  frogContinuousCorrect = 0;
+  frogWrongStreak = 0;
+  frogCorrectTotal = 0;
+
+  frogCurrentWord = null;
+
+
+  // =====================================
+  // TẠO BỘ CÂU HỎI MỚI
+  // =====================================
+
+  createFrogQuestionDeck();
+
+
+  // =====================================
+  // ĐÓNG MÀN HÌNH START / GAME OVER
+  // =====================================
+
+  document
+    .getElementById("frogMessage")
+    .classList.remove("show");
+
+
+  // =====================================
+  // RESET ẾCH
+  // =====================================
+
+  const frog =
+    document.getElementById("frogCharacter");
+
+  frog.classList.remove(
+    "grow1",
+    "grow2",
+    "grow3",
+    "shrink1",
+    "shrink2"
+  );
+
+
+  // =====================================
+  // RESET SCORE
+  // =====================================
+
+  updateFrogScore();
+
+
+  // =====================================
+  // BẮT ĐẦU CÂU HỎI ĐẦU TIÊN
+  // =====================================
+
+  nextFrogQuestion();
+}
+
+
+
+</script>
+
+
+</body>
+</html>
